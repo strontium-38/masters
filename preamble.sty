@@ -136,6 +136,20 @@
 \usepackage{pgfplotstable}
 \usepackage{csvsimple}
 
+% ----- Explained equations helper -----
+% Usage: \Eq{label}{equation}{units}{explanation}
+%   #1 label without the 'eq:' prefix (so \Eq{TS} creates label eq:TS)
+%   #2 the equation body (e.g. \mathrm{TS} = \frac{...}{...})
+%   #3 the units, written with \unit{...}
+%   #4 the explanation text placed directly below the equation
+\NewDocumentCommand{\Eq}{m m m m}{%
+  \begin{equation}
+    #2 \quad \left[ #3 \right]
+    \label{eq:#1}
+  \end{equation}
+  \noindent #4\par\medskip
+}
+
 % ----- Microtype for better character protrusion (LuaLaTeX compatible) -----
 \usepackage{microtype}
 

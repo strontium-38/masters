@@ -85,6 +85,7 @@
               ++ (docxInputs pkgs)
               ++ [ s.pdf s.clean s.docx ];
             shellHook = ''
+              export SOURCE_DATE_EPOCH=$(date +%s)
               echo "commands: pdf | clean | docx   (or nix run .#[pdf|clean|docx])"
             '';
           };

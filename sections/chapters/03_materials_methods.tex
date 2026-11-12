@@ -30,16 +30,7 @@ Initially, porcelain crucibles were placed in a muffle furnace at \qty{550}{\cel
 
 The crucibles were subsequently placed in a muffle furnace at \qty{550}{\celsius} for \qty{50}{\minute}. Thereafter, they were transferred to an oven at \qty{105}{\celsius} for \qty{15}{\minute} and then moved to a desiccator until they reached room temperature; the final masses were recorded to calculate \glsauto{vs}.
 
-\Glsentrylongauto{ts}, and \glsentrylongauto{vs} were calculated as follows:
-\begin{equation}
-    \mathrm{TS} = \frac{M_{105} - M_{\text{crucible}}}{V_{\text{sample}}} \quad \left[\unit{\gram\per\litre}\right]
-    \label{eq:TS}
-\end{equation}
-\begin{equation}
-    \mathrm{VS} = \frac{M_{105} - M_{550}}{V_{\text{sample}}} \quad \left[\unit{\gram\per\litre}\right]
-    \label{eq:VS}
-\end{equation}
-where $M_{\text{wet}}$ is the mass of crucible plus wet sample, $M_{105}$ is the mass after drying at \qty{105}{\celsius}, $M_{550}$ is the mass after ignition at \qty{550}{\celsius}, $M_{\text{crucible}}$ is the mass of the empty crucible and $V_{\text{sample}}$ is the volume of the sample. The volume is in \unit{\litre} and the mass is in \unit{\gram} (\Cref{tab:solids}).
+\Glsentrylongauto{ts} and \glsauto{vs} were calculated using \Cref{eq:TS} and \Cref{eq:VS}, respectively; the full definitions of all variables are given in \Cref{sec:equations_used}. The results, with volume expressed in \unit{\litre} and mass in \unit{\gram}, are listed in \Cref{tab:solids}.
 
 \begingroup
 \tablesetup
@@ -96,12 +87,7 @@ where $M_{\text{wet}}$ is the mass of crucible plus wet sample, $M_{105}$ is the
 \subsection{Density Determination}
 \label{subsec:d_determination}
 
-Density was determined using a gravimetric volumetric method using graduated cylinders. Dry cylinders were weighed empty, then filled with distilled water at \qty{20}{\celsius} and weighed again to verify the reading accuracy (density of water at $\rho_{20\,°C} = \qty{998.21}{\gram\per\litre}$). After drying, each cylinder was filled with a known volume of sample and weighed. The density of each material was calculated using
-\begin{equation}
-    \rho = \frac{M_{\text{total}} - M_{\text{cylinder}}}{V_{\text{sample}}} \quad \left[\unit{\gram\per\litre}\right]
-    \label{eq:density}
-\end{equation}
-where $M_{\text{total}}$ is the mass of cylinder plus sample, $M_{\text{cylinder}}$ is the empty cylinder mass, and $V_{\text{sample}}$ is the measured volume, the masses were measured in \unit{\gram} and the volume in \unit{\litre} (\Cref{tab:density}).
+Density was determined using a gravimetric volumetric method using graduated cylinders. Dry cylinders were weighed empty, then filled with distilled water at \qty{20}{\celsius} and weighed again to verify the reading accuracy (density of water at $\rho_{20\,°C} = \qty{998.21}{\gram\per\litre}$). After drying, each cylinder was filled with a known volume of sample and weighed. The density of each material was calculated using \Cref{eq:density}; the variable definitions and units are given in \Cref{sec:equations_used}, and the results are summarised in \Cref{tab:density}.
 
 \begingroup
 \tablesetup
@@ -202,17 +188,7 @@ The reactor had a working volume of \qty{1}{\litre} and was operated in semi-con
 
 The reactor was maintained at \qty{35}{\celsius}, which is close to the optimal temperature for mesophilic microorganisms \parencite{choorit2007}. The \glsauto{olr} was set at a maximum of \qty{4}{\kilo\gram\VS\per\cubic\metre\per\day}, with an \glsauto{hrt} of \num{30} days, which is suitable for stable co-digestion of \glsauto{fw} and \glsauto{gl} \parencite{tomczak2025}. The pH was maintained at approximately \num{7} by adding \glsauto{khco3} to the feed solution at a concentration of \qty{10}{\gram\per\litre}, and to the reactor whenever the pH dropped below \num[round-mode = places, round-precision = 1]{6}.
 
-In the \Cref{eq:HRT,eq:OLR}, about \glsauto{hrt} and \glsauto{olr}, respectively:
-
-\begin{equation}
-    \mathrm{HRT} = \frac{V}{Q} \quad \left[\unit{\day}\right]
-    \label{eq:HRT}
-\end{equation}
-\begin{equation}
-    \mathrm{OLR} = \frac{S_{\text{in}} \times Q}{V} \quad \left[\unit{\kilo\gram\VS\per\cubic\meter\per\day}\right]
-    \label{eq:OLR}
-\end{equation}
-where $S_{\text{in}}$ is the influent \unit{\VS} concentration (\unit{\kilo\gram\per\cubic\metre}), $Q$ is the volumetric flow rate (\unit{\cubic\metre\per\day}), and $V$ is the reactor working volume (\unit{\cubic\metre}).
+The \glsauto{hrt} and \glsauto{olr} are defined according to \Cref{eq:HRT} and \Cref{eq:OLR}, respectively; the variable definitions and units are given in \Cref{sec:equations_used}.
 
 \subsection{Feeding Solution}
 \label{subsec:feeding_solution}
@@ -292,18 +268,9 @@ The \glsauto{ampts} (hardware~\Cref{fig:ampts-hard}, software~\Cref{fig:ampts-so
 \subsection{Analysis Methods}
 \label{subsec:analysis_methods}
 
-The method of DiLallo and Albertson \apud{dilallo1961}{ribas2007} was used to measure \glsauto{alk} and \glsauto{vfa}. The collected sample was first centrifuged at \qty{2604}{\gforce} for \num{30} minutes, to filter the particulates before performing the measurements.
+The method of DiLallo and Albertson \apud{dilallo1961}{ribas2007} was used to measure \glsauto{ta} and \glsauto{vfa}. The collected sample was first centrifuged at \qty{2604}{\gforce} for \num{30} minutes, to filter the particulates before performing the measurements.
 
-The volumes were measured in \unit{\milli\litre}, the sample volume was always \qty{50}{\milli\litre}, the normality (\unit{\normality}) of the acid and base, at first was \num{0.1}, but then it was changed to \num[round-mode = places, round-precision = 1]{1}. The \Cref{eq:TA} is expressed in \unit{\milli\gram\CaCO\per\litre}, and \Cref{eq:VFA} is expressed in \unit{\milli\gram\CHCOOH\per\litre}.
-
-\begin{equation}
-    \mathrm{TA} = \frac{N_\text{acid} * V_\text{acid} * 50000}{V_\text{sample}} \quad \left[\unit{\milli\gram\CaCO\per\litre}\right]
-    \label{eq:TA}
-\end{equation}
-\begin{equation}
-    \mathrm{VFA} = \frac{N_\text{base} * V_\text{base} * 60000}{V_\text{sample}} \quad \left[\unit{\milli\gram\CHCOOH\per\litre}\right]
-    \label{eq:VFA}
-\end{equation}
+The volumes were measured in \unit{\milli\litre}, the sample volume was always \qty{50}{\milli\litre}, the normality (\unit{\normality}) of the acid and base, at first was \num{0.1}, but then it was changed to \num[round-mode = places, round-precision = 1]{1}. The \glsauto{ta} and \glsauto{vfa} were calculated using \Cref{eq:TA} and \Cref{eq:VFA}, respectively, as detailed in \Cref{sec:equations_used}.
 
 \subsection{Feeding of the reactor}
 \label{subsec:feed_reac}
@@ -370,77 +337,143 @@ The volumes were measured in \unit{\milli\litre}, the sample volume was always \
 \end{ThreePartTable}
 \endgroup
 
-\subsection{Performance Calculations}
-\label{subsec:performance_calculations}
+\section{Equations Used}
+\label{sec:equations_used}
 
-The following equations were used to calculate the performance indicators reported in the \Cref{ch:discussion}.
+This section consolidates every mathematical expression used in this study, together with the definition of each variable. The equations are grouped by their area of application. The performance indicators derived from these equations are reported and discussed in \Cref{ch:discussion}.
 
-\begin{equation}
-    Q = \frac{V_r}{\mathrm{HRT}} \quad \left[\unit{\cubic\metre\per\day}\right]
-    \label{eq:Q}
-\end{equation}
+\subsection*{Solids determination}
 
-\begin{equation}
-    m_{\mathrm{VS,day}} = \mathrm{OLR} \cdot V_r \quad \left[\unit{\gram\per\day}\right]
-    \label{eq:mVS_day}
-\end{equation}
+\Eq{TS}{
+    \mathrm{TS} = \frac{M_{105} - M_{\text{crucible}}}{V_{\text{sample}}}
+}{\unit{\gram\per\litre}}{
+    where $M_{105}$ is the mass of the crucible plus the dried sample (\unit{\gram}), $M_{\text{crucible}}$ is the mass of the empty crucible (\unit{\gram}), and $V_{\text{sample}}$ is the sample volume (\unit{\litre}). The difference $M_{105} - M_{\text{crucible}}$ therefore corresponds to the mass of total solids contained in the sample.
+}
 
-\begin{equation}
-    M_{\mathrm{VS}}(n) = \sum_{i=0}^{n} m_{\mathrm{VS,day}}(i) \quad \left[\unit{\gram}\right]
-    \label{eq:cumVS}
-\end{equation}
+\Eq{VS}{
+    \mathrm{VS} = \frac{M_{105} - M_{550}}{V_{\text{sample}}}
+}{\unit{\gram\per\litre}}{
+    where $M_{105}$ is the mass after drying at \qty{105}{\celsius} (\unit{\gram}), $M_{550}$ is the mass after ignition at \qty{550}{\celsius} (\unit{\gram}), and $V_{\text{sample}}$ is the sample volume (\unit{\litre}). The difference $M_{105} - M_{550}$ corresponds to the mass of volatile solids, i.e.\ the fraction of total solids lost on ignition.
+}
 
-\begin{equation}
-    Y(n) = \frac{V_{\mathrm{CH_4}}(n)}{M_{\mathrm{VS}}(n)} \quad \left[\unit{\nml\CH\per\gram\VSfed}\right]
-    \label{eq:cumYield}
-\end{equation}
+\subsection*{Density determination}
 
-\begin{equation}
-    r_{\mathrm{CH_4}}(n) = \frac{F_{\mathrm{CH_4}}(n)}{m_{\mathrm{VS,day}}(n)} \quad \left[\unit{\milli\litre\CH\per\gram\VSfed\per\day}\right]
-    \label{eq:dailyRate}
-\end{equation}
+\Eq{density}{
+    \rho = \frac{M_{\text{total}} - M_{\text{cylinder}}}{V_{\text{sample}}}
+}{\unit{\gram\per\litre}}{
+    where $M_{\text{total}}$ is the mass of the cylinder plus sample (\unit{\gram}), $M_{\text{cylinder}}$ is the mass of the empty cylinder (\unit{\gram}), and $V_{\text{sample}}$ is the measured sample volume (\unit{\litre}).
+}
 
-\begin{equation}
-    \dot{n}_{\mathrm{CH_4}}(n) = \frac{F_{\mathrm{CH_4}}(n)}{V_m \cdot V_r} \quad \left[\unit{\mol\CH\per\cubic\metre\per\day}\right]
-    \label{eq:molRate}
-\end{equation}
+\subsection*{Reactor operating parameters}
 
-\begin{equation}
-    \dot{V}_{\mathrm{CH_4}}(n) = \frac{F_{\mathrm{CH_4}}(n)}{1000 \cdot V_r} \quad \left[\unit{\litre\CH\per\reactorlitre\per\day}\right]
-    \label{eq:volRate}
-\end{equation}
+\Eq{HRT}{
+    \mathrm{HRT} = \frac{V}{Q}
+}{\unit{\day}}{
+    where $V$ is the reactor working volume (\unit{\cubic\metre}) and $Q$ is the volumetric flow rate (\unit{\cubic\metre\per\day}).
+}
 
-\begin{equation}
-    \Delta V_{\mathrm{CH_4}}(a,b) = V_{\mathrm{CH_4}}(b) - V_{\mathrm{CH_4}}(a-1) \quad \left[\unit{\nml}\right]
-    \label{eq:deltaVCH4}
-\end{equation}
+\Eq{OLR}{
+    \mathrm{OLR} = \frac{S_{\text{in}} \cdot Q}{V}
+}{\unit{\kilo\gram\VS\per\cubic\metre\per\day}}{
+    where $S_{\text{in}}$ is the influent volatile solids concentration (\unit{\kilo\gram\per\cubic\metre}), $Q$ is the volumetric flow rate (\unit{\cubic\metre\per\day}), and $V$ is the reactor working volume (\unit{\cubic\metre}).
+}
 
-\begin{equation}
-    \Delta M_{\mathrm{VS}}(a,b) = M_{\mathrm{VS}}(b) - M_{\mathrm{VS}}(a-1) \quad \left[\unit{\gram}\right]
-    \label{eq:deltaMVS}
-\end{equation}
+\subsection*{Alkalinity and volatile fatty acids}
 
-\begin{equation}
-    Y(a,b) = \frac{\Delta V_{\mathrm{CH_4}}(a,b)}{\Delta M_{\mathrm{VS}}(a,b)} \quad \left[\unit{\nml\CH\per\gram\VSfed}\right]
-    \label{eq:phaseYield}
-\end{equation}
+\Eq{TA}{
+    \mathrm{TA} = \frac{N_{\text{acid}} \cdot V_{\text{acid}} \cdot 50000}{V_{\text{sample}}}
+}{\unit{\milli\gram\CaCO\per\litre}}{
+    where $N_{\text{acid}}$ is the normality of the acid titrant (\unit{\normality}), $V_{\text{acid}}$ is the volume of acid consumed during the titration (\unit{\milli\litre}), and $V_{\text{sample}}$ is the sample volume (\unit{\milli\litre}). The constant \num{50000} combines the equivalent weight of \glsauto{caco3} with the unit-conversion factors from \unit{\gram} to \unit{\milli\gram} and from \unit{\litre} to \unit{\milli\litre}.
+}
 
-\begin{equation}
-    \overline{\dot{n}_{\mathrm{CH_4}}}(a,b) = \frac{1}{b - a + 1} \sum_{n=a}^{b} \dot{n}_{\mathrm{CH_4}}(n) \quad \left[\unit{\mol\CH\per\cubic\metre\per\day}\right]
-    \label{eq:avgMolRate}
-\end{equation}
+\Eq{VFA}{
+    \mathrm{VFA} = \frac{N_{\text{base}} \cdot V_{\text{base}} \cdot 60000}{V_{\text{sample}}}
+}{\unit{\milli\gram\CHCOOH\per\litre}}{
+    where $N_{\text{base}}$ is the normality of the base titrant (\unit{\normality}), $V_{\text{base}}$ is the volume of base consumed during the titration (\unit{\milli\litre}), and $V_{\text{sample}}$ is the sample volume (\unit{\milli\litre}). The constant \num{60000} combines the equivalent weight of \glsauto{ch3cooh} with the unit-conversion factors from \unit{\gram} to \unit{\milli\gram} and from \unit{\litre} to \unit{\milli\litre}.
+}
 
-\begin{equation}
-    \overline{\dot{V}_{\mathrm{CH_4}}}(a,b) = \frac{1}{b - a + 1} \sum_{n=a}^{b} \dot{V}_{\mathrm{CH_4}}(n) \quad \left[\unit{\litre\CH\per\reactorlitre\per\day}\right]
-    \label{eq:avgVolRate}
-\end{equation}
+\subsection*{Performance calculations}
 
-\begin{equation}
-    \overline{r_{\mathrm{CH_4}}}(a,b) = \frac{1}{b - a + 1} \sum_{n=a}^{b} r_{\mathrm{CH_4}}(n) \quad \left[\unit{\milli\litre\CH\per\gram\VSfed\per\day}\right]
-    \label{eq:avgDailyRate}
-\end{equation}
+\Eq{Q}{
+    Q = \frac{V_r}{\mathrm{HRT}}
+}{\unit{\cubic\metre\per\day}}{
+    where $V_r$ is the reactor working volume (\unit{\cubic\metre}) and $\mathrm{HRT}$ is the hydraulic retention time (\unit{\day}).
+}
 
-\begin{equation}
-    Y_{\text{overall}} = \frac{V_{\mathrm{CH_4}}(N_f)}{M_{\mathrm{VS}}(N_f)} \quad \left[\unit{\nml\CH\per\gram\VSfed}\right]
-    \label{eq:overallYield}
-\end{equation}
+\Eq{mVS_day}{
+    m_{\mathrm{VS,day}} = \mathrm{OLR} \cdot V_r
+}{\unit{\gram\per\day}}{
+    where $\mathrm{OLR}$ is the organic loading rate (\unit{\gram\VS\per\litre\per\day}) and $V_r$ is the reactor working volume (\unit{\litre}).
+}
+
+\Eq{cumVS}{
+    M_{\mathrm{VS}}(n) = \sum_{i=0}^{n} m_{\mathrm{VS,day}}(i)
+}{\unit{\gram}}{
+    where $M_{\mathrm{VS}}(n)$ is the cumulative mass of volatile solids fed to the reactor up to day $n$ (\unit{\gram}) and $m_{\mathrm{VS,day}}(i)$ is the mass of volatile solids fed on day $i$ (\unit{\gram\per\day}).
+}
+
+\Eq{cumYield}{
+    Y(n) = \frac{V_{\mathrm{CH_4}}(n)}{M_{\mathrm{VS}}(n)}
+}{\unit{\nml\CH\per\gram\VSfed}}{
+    where $V_{\mathrm{CH_4}}(n)$ is the cumulative volume of methane produced up to day $n$ (\unit{\nml}) and $M_{\mathrm{VS}}(n)$ is the cumulative volatile solids fed up to day $n$ (\unit{\gram}).
+}
+
+\Eq{dailyRate}{
+    r_{\mathrm{CH_4}}(n) = \frac{F_{\mathrm{CH_4}}(n)}{m_{\mathrm{VS,day}}(n)}
+}{\unit{\milli\litre\CH\per\gram\VSfed\per\day}}{
+    where $F_{\mathrm{CH_4}}(n)$ is the instantaneous methane flow rate recorded on day $n$ (\unit{\milli\litre\per\day}) and $m_{\mathrm{VS,day}}(n)$ is the mass of volatile solids fed on day $n$ (\unit{\gram\per\day}).
+}
+
+\Eq{molRate}{
+    \dot{n}_{\mathrm{CH_4}}(n) = \frac{F_{\mathrm{CH_4}}(n)}{V_m \cdot V_r}
+}{\unit{\mol\CH\per\cubic\metre\per\day}}{
+    where $F_{\mathrm{CH_4}}(n)$ is the methane flow rate on day $n$ (\unit{\milli\litre\per\day}), $V_m$ is the molar volume of an ideal gas at the standard conditions used by the \glsauto{ampts} ($V_m = \qty{22.414}{\litre\per\mol}$ at \qty{0}{\celsius} and \qty{101.325}{\kilo\pascal}), and $V_r$ is the reactor working volume (\unit{\cubic\metre}).
+}
+
+\Eq{volRate}{
+    \dot{V}_{\mathrm{CH_4}}(n) = \frac{F_{\mathrm{CH_4}}(n)}{1000 \cdot V_r}
+}{\unit{\litre\CH\per\reactorlitre\per\day}}{
+    where $F_{\mathrm{CH_4}}(n)$ is the methane flow rate on day $n$ (\unit{\milli\litre\per\day}), the factor \num{1000} converts millilitres to litres, and $V_r$ is the reactor working volume (\unit{\litre}).
+}
+
+\Eq{deltaVCH4}{
+    \Delta V_{\mathrm{CH_4}}(a,b) = V_{\mathrm{CH_4}}(b) - V_{\mathrm{CH_4}}(a-1)
+}{\unit{\nml}}{
+    where $V_{\mathrm{CH_4}}(b)$ is the cumulative methane volume at the end of day $b$ (\unit{\nml}) and $V_{\mathrm{CH_4}}(a-1)$ is the cumulative methane volume at the end of the day preceding the start of a given phase, so that $\Delta V_{\mathrm{CH_4}}(a,b)$ is the methane produced during that phase (days $a$ to $b$).
+}
+
+\Eq{deltaMVS}{
+    \Delta M_{\mathrm{VS}}(a,b) = M_{\mathrm{VS}}(b) - M_{\mathrm{VS}}(a-1)
+}{\unit{\gram}}{
+    where $M_{\mathrm{VS}}(b)$ is the cumulative volatile solids fed by the end of day $b$ (\unit{\gram}) and $M_{\mathrm{VS}}(a-1)$ is the cumulative volatile solids fed by the end of the day preceding the phase, so that $\Delta M_{\mathrm{VS}}(a,b)$ is the volatile solids fed within the phase.
+}
+
+\Eq{phaseYield}{
+    Y(a,b) = \frac{\Delta V_{\mathrm{CH_4}}(a,b)}{\Delta M_{\mathrm{VS}}(a,b)}
+}{\unit{\nml\CH\per\gram\VSfed}}{
+    where $\Delta V_{\mathrm{CH_4}}(a,b)$ and $\Delta M_{\mathrm{VS}}(a,b)$ are defined in \Cref{eq:deltaVCH4,eq:deltaMVS}, respectively. This expression yields the average methane yield over a defined phase.
+}
+
+\Eq{avgMolRate}{
+    \overline{\dot{n}_{\mathrm{CH_4}}}(a,b) = \frac{1}{b - a + 1} \sum_{n=a}^{b} \dot{n}_{\mathrm{CH_4}}(n)
+}{\unit{\mol\CH\per\cubic\metre\per\day}}{
+    where $\dot{n}_{\mathrm{CH_4}}(n)$ is the molar methane production rate on day $n$ (\Cref{eq:molRate}) and $(b - a + 1)$ is the number of days in the phase.
+}
+
+\Eq{avgVolRate}{
+    \overline{\dot{V}_{\mathrm{CH_4}}}(a,b) = \frac{1}{b - a + 1} \sum_{n=a}^{b} \dot{V}_{\mathrm{CH_4}}(n)
+}{\unit{\litre\CH\per\reactorlitre\per\day}}{
+    where $\dot{V}_{\mathrm{CH_4}}(n)$ is the volumetric methane production rate on day $n$ (\Cref{eq:volRate}) and $(b - a + 1)$ is the number of days in the phase.
+}
+
+\Eq{avgDailyRate}{
+    \overline{r_{\mathrm{CH_4}}}(a,b) = \frac{1}{b - a + 1} \sum_{n=a}^{b} r_{\mathrm{CH_4}}(n)
+}{\unit{\milli\litre\CH\per\gram\VSfed\per\day}}{
+    where $r_{\mathrm{CH_4}}(n)$ is the specific daily methane production rate on day $n$ (\Cref{eq:dailyRate}) and $(b - a + 1)$ is the number of days in the phase.
+}
+
+\Eq{overallYield}{
+    Y_{\text{overall}} = \frac{V_{\mathrm{CH_4}}(N_f)}{M_{\mathrm{VS}}(N_f)}
+}{\unit{\nml\CH\per\gram\VSfed}}{
+    where $V_{\mathrm{CH_4}}(N_f)$ is the final cumulative methane volume produced during the experiment (\unit{\nml}) and $M_{\mathrm{VS}}(N_f)$ is the final cumulative volatile solids fed (\unit{\gram}).
+}

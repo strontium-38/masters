@@ -139,7 +139,7 @@ type={units}}%
 
 \bibglsnewsymbol{volume}%
 {symbol={v},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{xii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{6}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{36}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{40}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{xii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{6}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{38}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}},
 sort={16|},
 type={units}}%
 {v}%
@@ -147,8 +147,8 @@ type={units}}%
 \glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{xii}}
 \glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}}
 \glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{6}}
-\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{36}}
-\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{40}}
+\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{38}}
+\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{42}}
 
 
 \bibglsnewsymbol{molarity}%
