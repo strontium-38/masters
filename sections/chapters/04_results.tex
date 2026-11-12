@@ -1,6 +1,158 @@
 \chapter{Results}
 \label{ch:results}
 
+\section{Physical and Chemical Characterisation Results}
+\label{sec:phy_chem_char_res}
+
+This section reports the physical and chemical characterisation of the substrates and inoculum, using the methodology described in \Cref{sec:phy_chem_char}.
+
+\begin{landscape}
+
+\subsection{Solids Content}
+\label{subsec:results_solids}
+
+\Cref{tab:solids} summarises the \glsauto{ts}, \glsauto{vs} and \glsauto{fs} contents determined for \glsauto{fw}, \glsauto{cgl} and the inoculum.
+
+\begingroup
+\tablesetup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{ThreePartTable}
+    \begin{xltabular}{\linewidth}{@{} C C C C C C C C c C C c @{}}
+
+    \caption{\Glsentrylongauto{ts}, \Glsentrylongauto{vs} and \Glsentrylongauto{fs} values}
+    \label{tab:solids} \\
+
+    \toprule
+    \multicolumn{2}{c}{\thead{Sample}} &
+    \thead{$M_{\text{crucible}}$\\(\unit{\gram})} &
+    \thead{$M_{\text{wet}}$\\(\unit{\gram})} &
+    \thead{$M_{\text{sample}}$\\(\unit{\gram})} &
+    \thead{$V_{\text{sample}}$\\(\unit{\litre})} &
+    \thead{$M_{105}$\\(\unit{\gram})} &
+    \thead{\glsauto{ts}\\(\unit{\gram\per\litre})} &
+    \thead{Average \glsauto{ts}\\(\unit{\gram\per\litre})} &
+    \thead{$M_{550}$\\(\unit{\gram})} &
+    \thead{\glsauto{vs}\\(\unit{\gram\per\litre})} &
+    \thead{Average \glsauto{vs}\\(\unit{\gram\per\litre})} \\
+    \midrule
+    \endfirsthead
+
+    \multicolumn{12}{l}{\textit{\Cref{tab:solids} continued}} \\
+    \toprule
+    \multicolumn{2}{c}{\thead{Sample}} &
+    \thead{$M_{\text{crucible}}$\\(\unit{\gram})} &
+    \thead{$M_{\text{wet}}$\\(\unit{\gram})} &
+    \thead{$M_{\text{sample}}$\\(\unit{\gram})} &
+    \thead{$V_{\text{sample}}$\\(\unit{\litre})} &
+    \thead{$M_{105}$\\(\unit{\gram})} &
+    \thead{\glsauto{ts}\\(\unit{\gram\per\litre})} &
+    \thead{Average \glsauto{ts}\\(\unit{\gram\per\litre})} &
+    \thead{$M_{550}$\\(\unit{\gram})} &
+    \thead{\glsauto{vs}\\(\unit{\gram\per\litre})} &
+    \thead{Average \glsauto{vs}\\(\unit{\gram\per\litre})} \\
+    \midrule
+    \endhead
+
+    \bottomrule
+    \endlastfoot
+
+    \directlua{emit_grouped_table("data/processed/solids.csv", 12, "2")}
+
+    \end{xltabular}
+\end{ThreePartTable}
+\endgroup
+
+\end{landscape}
+
+\subsection{Density}
+\label{subsec:results_density}
+
+The density values obtained for each material are presented in \Cref{tab:density}.
+
+\begingroup
+\tablesetup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{ThreePartTable}
+    \begin{xltabular}{\linewidth}{@{} C C C C C C c @{}}
+        \caption{Results of density for substrates and inoculum}
+        \label{tab:density} \\
+
+        \toprule
+        \multicolumn{2}{c}{\thead{Sample}} &
+        \thead{$M_{\text{cylinder}}$ (\unit{\gram})} &
+        \thead{$M_{\text{total}}$ (\unit{\gram})} &
+        \thead{$V_{\text{sample}}$ (\unit{\litre})} &
+        \thead{Density\\(\unit{\gram\per\litre})} &
+        \thead{Average Density\\(\unit{\gram\per\litre})} \\
+        \midrule
+        \endfirsthead
+
+        \multicolumn{7}{l}{\textit{\Cref{tab:density} continued}} \\
+        \toprule
+        \multicolumn{2}{c}{\thead{Sample}} &
+        \thead{$M_{\text{cylinder}}$ (\unit{\gram})} &
+        \thead{$M_{\text{total}}$ (\unit{\gram})} &
+        \thead{$V_{\text{sample}}$ (\unit{\litre})} &
+        \thead{Density\\(\unit{\gram\per\litre})} &
+        \thead{Average Density\\(\unit{\gram\per\litre})} \\
+        \midrule
+        \endhead
+
+        \bottomrule
+        \endlastfoot
+
+        \directlua{emit_grouped_table("data/processed/density.csv", 7, "2")}
+
+    \end{xltabular}
+\end{ThreePartTable}
+\endgroup
+
+\subsection{Total Carbon and Total Nitrogen}
+\label{subsec:results_tc_tn}
+
+The \glsauto{tc} and \glsauto{tn} contents of the substrates are presented in \Cref{tab:toc}.
+
+\begingroup
+\tablesetup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{ThreePartTable}
+    \begin{xltabular}{\linewidth}{@{} C C C C C C C @{}}
+
+        \caption{\Glsentrylongauto{tc} and \Glsentrylongauto{tn} for substrates}
+        \label{tab:toc} \\
+
+        \toprule
+        \multicolumn{2}{c}{\thead{Substrate}} &
+        \thead{\GLS{toc}\\(\unit{\milli\gram\per\litre})} &
+        \thead{\GLS{tc}\\(\unit{\milli\gram\per\litre})} &
+        \thead{Average \GLS{tc}\\(\unit{\milli\gram\per\litre})} &
+        \thead{\GLS{tn}\\(\unit{\milli\gram\per\litre})} &
+        \thead{Average \GLS{tn}\\(\unit{\milli\gram\per\litre})} \\
+        \midrule
+        \endfirsthead
+
+        \multicolumn{7}{l}{\textit{\Cref{tab:toc} continued}} \\
+        \toprule
+        \multicolumn{2}{c}{\thead{Substrate}} &
+        \thead{\GLS{toc}\\(\unit{\milli\gram\per\litre})} &
+        \thead{\GLS{tc}\\(\unit{\milli\gram\per\litre})} &
+        \thead{Average \GLS{tc}\\(\unit{\milli\gram\per\litre})} &
+        \thead{\GLS{tn}\\(\unit{\milli\gram\per\litre})} &
+        \thead{Average \GLS{tn}\\(\unit{\milli\gram\per\litre})} \\
+        \midrule
+        \endhead
+
+        \bottomrule
+        \endlastfoot
+
+        \directlua{emit_grouped_table("data/processed/toc.csv", 7, "2")}
+    \end{xltabular}
+\end{ThreePartTable}
+\endgroup
+
 \section{Reactor Condition and Visual Observations}
 \label{sec:reactor_condition}
 

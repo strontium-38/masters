@@ -506,12 +506,12 @@ INPUT ./assets/graphs/gebreegziabher2025-flow-ferm.tex
 INPUT ./assets/graphs/gebreegziabher2025-flow-ferm.tex
 OUTPUT build/sections/chapters/03_materials_methods.aux
 INPUT ./sections/chapters/03_materials_methods.tex
+INPUT ./assets/graphs/reactor-model.tex
+INPUT ./assets/graphs/reactor-model.tex
 INPUT /nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-texmfdist/fonts/tfm/public/cm/cmmi10.tfm
 INPUT /nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-texmfdist/fonts/tfm/public/cm/cmmi7.tfm
 INPUT /nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-texmfdist/fonts/tfm/public/cm/cmmib10.tfm
 INPUT /nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-texmfdist/fonts/tfm/public/amsfonts/cmextra/cmmib7.tfm
-INPUT ./assets/graphs/reactor-model.tex
-INPUT ./assets/graphs/reactor-model.tex
 INPUT ./data/processed/nutrients.csv
 INPUT ./data/processed/nutrients.csv
 INPUT ./data/processed/nutrients.csv

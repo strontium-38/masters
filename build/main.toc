@@ -15,23 +15,27 @@
 \contentsline {section}{\numberline {4.3}Inoculum Collection}{11}{section.4.3}%
 \contentsline {section}{\numberline {4.4}Physical and Chemical Characterisation}{12}{section.4.4}%
 \contentsline {subsection}{\numberline {4.4.1}TS and VS Determination}{12}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Density Determination}{14}{subsection.4.4.2}%
-\contentsline {subsection}{\numberline {4.4.3}Determination of TOC and TN}{14}{subsection.4.4.3}%
-\contentsline {section}{\numberline {4.5}Experimental Setup}{15}{section.4.5}%
-\contentsline {subsection}{\numberline {4.5.1}Feeding Solution}{15}{subsection.4.5.1}%
-\contentsline {subsection}{\numberline {4.5.2}Biogas Production}{16}{subsection.4.5.2}%
-\contentsline {subsection}{\numberline {4.5.3}Analysis Methods}{18}{subsection.4.5.3}%
-\contentsline {subsection}{\numberline {4.5.4}Feeding of the reactor}{18}{subsection.4.5.4}%
-\contentsline {section}{\numberline {4.6}Equations Used}{20}{section.4.6}%
-\contentsline {chapter}{\numberline {5}Results}{24}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Reactor Condition and Visual Observations}{24}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Biogas Production}{25}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}Overall Production}{25}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}Adaptation Phase}{27}{subsection.5.2.2}%
-\contentsline {subsection}{\numberline {5.2.3}Co-digestion of Food Waste and Crude Glycerol}{29}{subsection.5.2.3}%
-\contentsline {subsection}{\numberline {5.2.4}Digestion of Crude Glycerol}{31}{subsection.5.2.4}%
-\contentsline {subsection}{\numberline {5.2.5}Post-feeding Period}{33}{subsection.5.2.5}%
-\contentsline {subsection}{\numberline {5.2.6}Alkalinity and Volatile Fatty Acids}{35}{subsection.5.2.6}%
+\contentsline {subsection}{\numberline {4.4.2}Density Determination}{12}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Determination of TOC and TN}{13}{subsection.4.4.3}%
+\contentsline {section}{\numberline {4.5}Experimental Setup}{13}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Feeding Solution}{14}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Biogas Production}{14}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Analysis Methods}{16}{subsection.4.5.3}%
+\contentsline {subsection}{\numberline {4.5.4}Feeding of the reactor}{16}{subsection.4.5.4}%
+\contentsline {section}{\numberline {4.6}Equations Used}{18}{section.4.6}%
+\contentsline {chapter}{\numberline {5}Results}{22}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Physical and Chemical Characterisation Results}{22}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Solids Content}{23}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Density}{24}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.1.3}Total Carbon and Total Nitrogen}{24}{subsection.5.1.3}%
+\contentsline {section}{\numberline {5.2}Reactor Condition and Visual Observations}{24}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Biogas Production}{26}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Overall Production}{26}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Adaptation Phase}{27}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Co-digestion of Food Waste and Crude Glycerol}{29}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {5.3.4}Digestion of Crude Glycerol}{31}{subsection.5.3.4}%
+\contentsline {subsection}{\numberline {5.3.5}Post-feeding Period}{33}{subsection.5.3.5}%
+\contentsline {subsection}{\numberline {5.3.6}Alkalinity and Volatile Fatty Acids}{35}{subsection.5.3.6}%
 \contentsline {chapter}{\numberline {6}Discussion}{37}{chapter.6}%
 \contentsline {chapter}{\numberline {7}Conclusion}{43}{chapter.7}%
 \contentsline {chapter}{References}{45}{chapter*.44}%

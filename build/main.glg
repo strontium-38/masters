@@ -143,6 +143,8 @@ Added dependent: volume
 Writing build/./main-1.glstex
 Encoding: UTF-8
 ca_hco3
+caco3
+ch3cooh
 ch4
 cn_ratio
 co2
@@ -152,7 +154,7 @@ o2
 pdo
 vfa_alk
 vpv
-10 entries written to build/./main-1.glstex.
+12 entries written to build/./main-1.glstex.
 Selecting entries for resource main-2.glstex.
 Writing build/./main-2.glstex
 Encoding: UTF-8
@@ -223,4 +225,4 @@ pt.volume
 pt.molarity
 pt.gforce
 18 entries written to build/./main-5.glstex.
-82 entries written in total.
+84 entries written in total.
