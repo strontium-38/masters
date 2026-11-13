@@ -93,6 +93,11 @@ Consider using \glsps{volume} or \glspt{volume} instead of \gls{volume}
 Warning: Entry 'vpv' has potentially nested link text in field: name
 Consider using \glsps{volume} or \glspt{volume} instead of \gls{volume}
 Added dependent: volume
+Warning: Entry 'wpw' has potentially nested link text in field: name
+Consider using \glsps{weight} or \glspt{weight} instead of \gls{weight}
+Warning: Entry 'wpw' has potentially nested link text in field: name
+Consider using \glsps{weight} or \glspt{weight} instead of \gls{weight}
+Added dependent: weight
 Processing resource main-2.glstex.
 Processing resource main-3.glstex.
 Warning: Entry 'pt.ta' has potentially nested link text in field: long
@@ -109,6 +114,10 @@ Warning: Entry 'pt.vpv' has potentially nested link text in field: name
 Consider using \glsps{pt.volume} or \glspt{pt.volume} instead of \gls{pt.volume}
 Warning: Entry 'pt.vpv' has potentially nested link text in field: name
 Consider using \glsps{pt.volume} or \glspt{pt.volume} instead of \gls{pt.volume}
+Warning: Entry 'pt.wpw' has potentially nested link text in field: name
+Consider using \glsps{pt.weight} or \glspt{pt.weight} instead of \gls{pt.weight}
+Warning: Entry 'pt.wpw' has potentially nested link text in field: name
+Consider using \glsps{pt.weight} or \glspt{pt.weight} instead of \gls{pt.weight}
 Processing resource main-5.glstex.
 Selecting entries for resource main.glstex.
 Added dependent: alk
@@ -118,7 +127,10 @@ ad
 alk
 ampts
 cgl
+cod
 cstr
+fame
+ffa
 fs
 fw
 gl
@@ -127,6 +139,7 @@ mong
 olr
 pgl
 ta
+tag
 tc
 tn
 toc
@@ -135,13 +148,15 @@ upb
 vfa
 vs
 wwtp
-21 entries written to build/./main.glstex.
+25 entries written to build/./main.glstex.
 Selecting entries for resource main-1.glstex.
 Added dependent: vfa
 Added dependent: ta
 Added dependent: volume
+Added dependent: weight
 Writing build/./main-1.glstex
 Encoding: UTF-8
+acetate
 ca_hco3
 caco3
 ch3cooh
@@ -149,12 +164,17 @@ ch4
 cn_ratio
 co2
 glucose
+h2
+h2_co2
+kcl
 khco3
-o2
+na2so4
+nacl
 pdo
 vfa_alk
 vpv
-12 entries written to build/./main-1.glstex.
+wpw
+18 entries written to build/./main-1.glstex.
 Selecting entries for resource main-2.glstex.
 Writing build/./main-2.glstex
 Encoding: UTF-8
@@ -174,9 +194,10 @@ year
 dil
 nml
 volume
+weight
 molarity
 gforce
-18 entries written to build/./main-2.glstex.
+19 entries written to build/./main-2.glstex.
 Selecting entries for resource main-3.glstex.
 Added dependent: pt.alk
 Writing build/./main-3.glstex
@@ -222,7 +243,8 @@ pt.year
 pt.dil
 pt.nml
 pt.volume
+pt.weight
 pt.molarity
 pt.gforce
-18 entries written to build/./main-5.glstex.
-84 entries written in total.
+19 entries written to build/./main-5.glstex.
+96 entries written in total.

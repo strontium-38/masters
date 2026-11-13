@@ -4,36 +4,42 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {3.1}{\ignorespaces \Glsentrylongauto {cgl} from biodisel production (Adapted from: \blx@tocontentsinit {0}\textcite {garlapati2016})}}{6}{figure.caption.13}%
-\contentsline {figure}{\numberline {3.2}{\ignorespaces Contaminations of the \glsentrylongauto {cgl} (Adapted from: \blx@tocontentsinit {0}\textcite {attarbachi2023})}}{6}{figure.caption.14}%
-\contentsline {figure}{\numberline {3.3}{\ignorespaces \glsentrysymbolauto {ch4} production from \glsentrylongauto {ad} (Adapted from: \blx@tocontentsinit {0}\textcite {li2011})}}{7}{figure.caption.15}%
-\contentsline {figure}{\numberline {3.4}{\ignorespaces Steps to produce \glsentrysymbolauto {ch4} from \glsentrylongauto {ad} (Adapted from: \blx@tocontentsinit {0}\textcite {gebreegziabher2025})}}{9}{figure.caption.16}%
+\contentsline {figure}{\numberline {3.1}{\ignorespaces \Glsentrylongauto {cgl} from biodiesel production (Adapted from: \blx@tocontentsinit {0}\textcite {garlapati2016})}}{6}{figure.caption.13}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Contaminations of the \glsentrylongauto {cgl} (Adapted from: \blx@tocontentsinit {0}\textcite {attarbachi2023})}}{8}{figure.caption.14}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces \glsentrysymbolauto {ch4} production from \glsentrylongauto {ad} (Adapted from: \blx@tocontentsinit {0}\textcite {li2011})}}{10}{figure.caption.15}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Steps to produce \glsentrysymbolauto {ch4} from \glsentrylongauto {ad} (Adapted from: \blx@tocontentsinit {0}\textcite {gebreegziabher2025})}}{11}{figure.caption.16}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Schematic of the experimental setup used}}{13}{figure.caption.17}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces \Glsentrylongauto {ampts} hardware}}{15}{figure.caption.18}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces \Glsentrylongauto {ampts} software}}{16}{figure.caption.19}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Schematic of the experimental setup used}}{18}{figure.caption.17}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces \Glsentrylongauto {ampts} hardware}}{20}{figure.caption.18}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces \Glsentrylongauto {ampts} software}}{21}{figure.caption.19}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {5.1}{\ignorespaces Visual changes in the reactor, within the first week.}}{25}{figure.caption.25}%
-\contentsline {figure}{\numberline {5.2}{\ignorespaces Visual for the masses inside the reactor.}}{25}{figure.caption.26}%
-\contentsline {figure}{\numberline {5.3}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml }}}{26}{figure.caption.27}%
-\contentsline {figure}{\numberline {5.4}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day }}}{27}{figure.caption.28}%
-\contentsline {figure}{\numberline {5.5}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml } (Adaptation Phase)}}{28}{figure.caption.29}%
-\contentsline {figure}{\numberline {5.6}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day } (Adaptation Phase)}}{28}{figure.caption.30}%
-\contentsline {figure}{\numberline {5.7}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml } (co-digestion of \glsentrylongauto {fw} and \glsentrylongauto {cgl})}}{29}{figure.caption.31}%
-\contentsline {figure}{\numberline {5.8}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day } (co-digestion of \glsentrylongauto {fw} and \glsentrylongauto {cgl})}}{30}{figure.caption.32}%
-\contentsline {figure}{\numberline {5.9}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \hour } (co-digestion of \glsentrylongauto {fw} and \glsentrylongauto {cgl})}}{30}{figure.caption.33}%
-\contentsline {figure}{\numberline {5.10}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml } (Anaerobic digestion of \glsentrylongauto {cgl})}}{32}{figure.caption.34}%
-\contentsline {figure}{\numberline {5.11}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day } (Anaerobic digestion of \glsentrylongauto {cgl})}}{32}{figure.caption.35}%
-\contentsline {figure}{\numberline {5.12}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \hour } (Anaerobic digestion of \glsentrylongauto {cgl})}}{33}{figure.caption.36}%
-\contentsline {figure}{\numberline {5.13}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml } (Post-feeding period)}}{34}{figure.caption.37}%
-\contentsline {figure}{\numberline {5.14}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day } (Post-feeding period)}}{34}{figure.caption.38}%
-\contentsline {figure}{\numberline {5.15}{\ignorespaces \Glsentrylongauto {alk} \& \glsentrylongauto {vfa} comparison graph}}{35}{figure.caption.39}%
-\contentsline {figure}{\numberline {5.16}{\ignorespaces pH \& \glsentrysymbolauto {vfa_alk} comparison graph}}{36}{figure.caption.40}%
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Visual changes in the reactor, within the first week.}}{30}{figure.caption.25}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces Visual for the masses inside the reactor.}}{30}{figure.caption.26}%
+\contentsline {figure}{\numberline {5.3}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml }}}{31}{figure.caption.27}%
+\contentsline {figure}{\numberline {5.4}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day }}}{32}{figure.caption.28}%
+\contentsline {figure}{\numberline {5.5}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml } (Adaptation Phase)}}{33}{figure.caption.29}%
+\contentsline {figure}{\numberline {5.6}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day } (Adaptation Phase)}}{33}{figure.caption.30}%
+\contentsline {figure}{\numberline {5.7}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml } (co-digestion of \glsentrylongauto {fw} and \glsentrylongauto {cgl})}}{34}{figure.caption.31}%
+\contentsline {figure}{\numberline {5.8}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day } (co-digestion of \glsentrylongauto {fw} and \glsentrylongauto {cgl})}}{35}{figure.caption.32}%
+\contentsline {figure}{\numberline {5.9}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \hour } (co-digestion of \glsentrylongauto {fw} and \glsentrylongauto {cgl})}}{35}{figure.caption.33}%
+\contentsline {figure}{\numberline {5.10}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml } (Anaerobic digestion of \glsentrylongauto {cgl})}}{37}{figure.caption.34}%
+\contentsline {figure}{\numberline {5.11}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day } (Anaerobic digestion of \glsentrylongauto {cgl})}}{37}{figure.caption.35}%
+\contentsline {figure}{\numberline {5.12}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \hour } (Anaerobic digestion of \glsentrylongauto {cgl})}}{38}{figure.caption.36}%
+\contentsline {figure}{\numberline {5.13}{\ignorespaces Cumulative volume of \glsentrysymbolauto {ch4} \unit {\nml } (Post-feeding period)}}{39}{figure.caption.37}%
+\contentsline {figure}{\numberline {5.14}{\ignorespaces Volume flow of \glsentrysymbolauto {ch4} \unit {\nml \per \day } (Post-feeding period)}}{39}{figure.caption.38}%
+\contentsline {figure}{\numberline {5.15}{\ignorespaces \Glsentrylongauto {alk} \& \glsentrylongauto {vfa} comparison graph}}{40}{figure.caption.39}%
+\contentsline {figure}{\numberline {5.16}{\ignorespaces pH \& \glsentrysymbolauto {vfa_alk} comparison graph}}{41}{figure.caption.40}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {6.1}{\ignorespaces Cumulative specific \glsentrysymbolauto {ch4} yield}}{39}{figure.caption.41}%
-\contentsline {figure}{\numberline {6.2}{\ignorespaces Daily yield of \glsentrysymbolauto {ch4}}}{40}{figure.caption.42}%
-\contentsline {figure}{\numberline {6.3}{\ignorespaces Volumetric productivity of \glsentrysymbolauto {ch4}}}{40}{figure.caption.43}%
+\contentsline {figure}{\numberline {6.1}{\ignorespaces Cumulative specific \glsentrysymbolauto {ch4} yield}}{44}{figure.caption.41}%
+\contentsline {figure}{\numberline {6.2}{\ignorespaces Daily yield of \glsentrysymbolauto {ch4}}}{45}{figure.caption.42}%
+\contentsline {figure}{\numberline {6.3}{\ignorespaces Volumetric productivity of \glsentrysymbolauto {ch4}}}{45}{figure.caption.43}%
 \addvspace {10\p@ }
+\babel@toc {english}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {english}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {english}{}\relax 

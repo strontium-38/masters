@@ -316,6 +316,54 @@
       \verb http://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-34582007000300005&nrm=iso
       \endverb
     \endentry
+    \entry{delaurentiis2027}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=23ae769583f3ce29c8405de31b9f5cac}{%
+           family={{De Laurentiis}},
+           familyi={D\bibinitperiod},
+           given={Valeria},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e794d3b7f2cece81b7a5744b4ee46125}{%
+           family={Listorti},
+           familyi={L\bibinitperiod},
+           given={Giulia},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b21f2fefd5444d09e2bdaa043386602e}
+      \strng{fullhash}{b21f2fefd5444d09e2bdaa043386602e}
+      \strng{fullhashraw}{b21f2fefd5444d09e2bdaa043386602e}
+      \strng{bibnamehash}{b21f2fefd5444d09e2bdaa043386602e}
+      \strng{authorbibnamehash}{b21f2fefd5444d09e2bdaa043386602e}
+      \strng{authornamehash}{b21f2fefd5444d09e2bdaa043386602e}
+      \strng{authorfullhash}{b21f2fefd5444d09e2bdaa043386602e}
+      \strng{authorfullhashraw}{b21f2fefd5444d09e2bdaa043386602e}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The European Union generates an estimated 58 million tonnes of food waste annually, with significant environmental, social, and economic implications. To address this issue, the EU has established a monitoring framework and introduced binding food waste reduction targets. This article presents the latest version of the Food System Material Flow Analysis (FS MFA) model, a detailed tool for estimating food waste generation in EU Member States, and compares FS MFA model estimates with Member State-reported data, revealing a good degree of similarity, despite differences in methodology and data sources. However, discrepancies highlight the need for model refinement and improved data collection and harmonization. The article recommends that Member States enhance data robustness through primary data collection, industry collaboration, and novel technologies like blockchain and mobile crowdsensing. An improved understanding of food waste generation and the development of effective measurement and reporting tools can support the reduction of food waste in line with Sustainable Development Goal 12.3, thus enabling the transition to a sustainable food system.}
+      \field{issn}{0956-053X}
+      \field{journaltitle}{Waste Management}
+      \field{title}{Assessing food waste generation in the EU: a comparison of the food system material flow analysis model with Member State-reported data}
+      \field{volume}{227}
+      \field{year}{2027}
+      \field{pages}{115928}
+      \range{pages}{1}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.wasman.2026.115928
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0956053X26005982
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0956053X26005982
+      \endverb
+      \keyw{Food waste,Material flow analysis,European Union,Sustainable food system,Waste reduction strategies,Food waste modelling}
+    \endentry
     \entry{degueurce2020}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=f5061fddb4d766ff13fdaafe2b1e62e0}{%
@@ -797,6 +845,130 @@
       \verb{url}
       \verb https://doi.org/10.1590/S1413-41522007000300002
       \endverb
+    \endentry
+    \entry{rosmini2026}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7259d9c9b2f53e9bf6a58f319b9f20e3}{%
+           family={Rosmini},
+           familyi={R\bibinitperiod},
+           given={Consolato},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fb82e58559b88d2517eaa35459878fe0}{%
+           family={Mitrev},
+           familyi={M\bibinitperiod},
+           given={Yavor},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5e645abe77ef9856282407fbc70df6ef}{%
+           family={Dimitrov},
+           familyi={D\bibinitperiod},
+           given={Momtchil},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ba11e1dd608f8c2d520b45a458d2d2a9}
+      \strng{fullhash}{ba11e1dd608f8c2d520b45a458d2d2a9}
+      \strng{fullhashraw}{ba11e1dd608f8c2d520b45a458d2d2a9}
+      \strng{bibnamehash}{ba11e1dd608f8c2d520b45a458d2d2a9}
+      \strng{authorbibnamehash}{ba11e1dd608f8c2d520b45a458d2d2a9}
+      \strng{authornamehash}{ba11e1dd608f8c2d520b45a458d2d2a9}
+      \strng{authorfullhash}{ba11e1dd608f8c2d520b45a458d2d2a9}
+      \strng{authorfullhashraw}{ba11e1dd608f8c2d520b45a458d2d2a9}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The rapid expansion of the biodiesel industry has led to a significant surplus of crude glycerol, creating both a challenge and an opportunity for its sustainable valorization. The aim of this review is to provide a comprehensive overview of glycerol upgrading strategies that integrate upstream purification methods with downstream catalytic conversion pathways. Conventional and emerging purification technologies are critically discussed, with particular attention to their efficiency, cost, and compatibility with catalytic processes. Major catalytic routes such as acetalization, oligomerization, carbonation, hydrogenolysis, oxidation, etherification, esterification and steam reforming are systematically analyzed in terms of reaction mechanisms, catalyst design, and process conditions. Although high conversions and selectivities are often achieved under optimized conditions, key limitations such as catalyst deactivation, equilibrium constraints, feedstock impurities, and scalability issues remain significant barriers to industrial implementation. The review highlights the strong interdependence between glycerol purity, catalytic performance, and process design, emphasizing the need for integrated approaches. Recent advances in multifunctional catalysts, reactor engineering, and process intensification are discussed as promising strategies to overcome current challenges. Overall, this work provides a critical perspective on the state of the art and identifies future directions toward the development of efficient, scalable, and sustainable glycerol-based biorefinery processes.}
+      \field{issn}{1420-3049}
+      \field{journaltitle}{Molecules}
+      \field{number}{11}
+      \field{title}{The Crude Glycerol Challenge: Purification Technologies and Possible Valorization Pathways in the Biodiesel Industry}
+      \field{volume}{31}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.3390/molecules31111841
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/1420-3049/31/11/1841
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/1420-3049/31/11/1841
+      \endverb
+    \endentry
+    \entry{saadon2026}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=910bcc107e1a58d138cb17e86ad2d3d6}{%
+           family={Saadon},
+           familyi={S\bibinitperiod},
+           given={Syazmi\bibnamedelimb Zul\bibnamedelimb Arif\bibnamedelima Hakimi},
+           giveni={S\bibinitperiod\bibinitdelim Z\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a40cd5ec10d1edf14aaf8eb9ef9ed4d4}{%
+           family={Patrick},
+           familyi={P\bibinitperiod},
+           given={David\bibnamedelima Onoja},
+           giveni={D\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9bde31696650ca79c8f6f096abb4a65e}{%
+           family={Osman},
+           familyi={O\bibinitperiod},
+           given={Noridah\bibnamedelima Binti},
+           giveni={N\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fa04ec5fb8e2a8016dfb3f00e16b914a}{%
+           family={Al–Swai},
+           familyi={A\bibinithyphendelim S\bibinitperiod},
+           given={Basem\bibnamedelima M.},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d16c629880866ce4835270aa437b281}{%
+           family={Amin},
+           familyi={A\bibinitperiod},
+           given={Umi\bibnamedelima Syahirah},
+           giveni={U\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c70469a37d7dd5c662dedad1f694050}{%
+           family={Zubairu},
+           familyi={Z\bibinitperiod},
+           given={Bello},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4e2155043f390d49b7a6b3d0a58a6e0d}
+      \strng{fullhash}{129b0db4004291a9587d35006398b9ae}
+      \strng{fullhashraw}{129b0db4004291a9587d35006398b9ae}
+      \strng{bibnamehash}{4e2155043f390d49b7a6b3d0a58a6e0d}
+      \strng{authorbibnamehash}{4e2155043f390d49b7a6b3d0a58a6e0d}
+      \strng{authornamehash}{4e2155043f390d49b7a6b3d0a58a6e0d}
+      \strng{authorfullhash}{129b0db4004291a9587d35006398b9ae}
+      \strng{authorfullhashraw}{129b0db4004291a9587d35006398b9ae}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The global production of crude glycerol has undeniably experienced significant growth since the rise of the biodiesel industry, resulting in a sevenfold expansion of the sector over the past decade. Government initiatives aimed at diversifying energy sources, curbing greenhouse gas emissions, and promoting rural development have played a pivotal role in generating excess crude glycerol in the market. Consequently, this oversupply has led to a sharp decline in its market value, opening the door for innovative technologies to add value to glycerol utilization. Thus, we conducted a comprehensive review of studies about the utilization of crude glycerol as an energy commodity within the broader biomass and bio-circular economy context. This encompassed various methods for harnessing glycerol and converting it into energy. Research indicates that focusing on glycerol for hydrogen and syngas production holds more promise and has the potential to benefit both the biodiesel industry and support regional climate and energy resilience goals. Notably, there has been a recent surge of interest in the dry reforming of glycerol, a process that combines waste glycerol with the greenhouse gas CO2. This approach shows great potential in addressing environmental issues, particularly in combating global warming and advancing sustainable bio-based industries in Southeast Asia.}
+      \field{issn}{0961-9534}
+      \field{journaltitle}{Biomass and Bioenergy}
+      \field{title}{A perspective review on crude glycerol waste production and its potential for energy application}
+      \field{volume}{214}
+      \field{year}{2026}
+      \field{pages}{109513}
+      \range{pages}{1}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.biombioe.2026.109513
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S096195342600588X
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S096195342600588X
+      \endverb
+      \keyw{Biodiesel waste,Crude glycerol,Energy production,Glycerol}
     \endentry
     \entry{scherhaufer2018}{article}{}{}
       \name{author}{5}{}{%

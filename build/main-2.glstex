@@ -139,21 +139,23 @@ type={units}}%
 
 \bibglsnewsymbol{volume}%
 {symbol={v},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{xii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{6}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{38}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}},
 sort={16|},
 type={units}}%
 {v}%
 {volume}
-\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{xii}}
-\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}}
-\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{6}}
-\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{38}}
-\glsxtrfieldlistadd{volume}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{42}}
+
+
+\bibglsnewsymbol{weight}%
+{symbol={w},
+sort={17|},
+type={units}}%
+{w}%
+{weight}
 
 
 \bibglsnewsymbol{molarity}%
 {symbol={\unit{\molar}},
-sort={17|},
+sort={18|},
 type={units}}%
 {\unit{\molar}}%
 {molarity}
@@ -161,7 +163,7 @@ type={units}}%
 
 \bibglsnewsymbol{gforce}%
 {symbol={\unit{\gforce}},
-sort={18|},
+sort={19|},
 type={units}}%
 {\unit{\gforce}}%
 {relative centrifugal force}

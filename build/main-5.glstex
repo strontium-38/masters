@@ -145,9 +145,17 @@ type={units-pt}}%
 {volume}
 
 
+\bibglsnewsymbol{pt.weight}%
+{symbol={m},
+sort={17|},
+type={units-pt}}%
+{m}%
+{massa}
+
+
 \bibglsnewsymbol{pt.molarity}%
 {symbol={\unit{\molar}},
-sort={17|},
+sort={18|},
 type={units-pt}}%
 {\unit{\molar}}%
 {molaridade}
@@ -155,7 +163,7 @@ type={units-pt}}%
 
 \bibglsnewsymbol{pt.gforce}%
 {symbol={\unit{\gforce}},
-sort={18|},
+sort={19|},
 type={units-pt}}%
 {\unit{\gforce}}%
 {força centrífuga relativa}
