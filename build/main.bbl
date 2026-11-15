@@ -19,66 +19,80 @@
 
 \refsection{0}
   \datalist[entry]{nty/global//global/global/global}
-    \entry{aguiar2026}{misc}{}{}
-      \name{author}{5}{}{%
-        {{un=0,uniquepart=base,hash=727253c29365ae4d303361072fd98dff}{%
+    \entry{aguiar2025}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=1637f163cff52022e928278c8a655db8}{%
            family={Aguiar},
            familyi={A\bibinitperiod},
-           given={Ana\bibnamedelima Beatriz},
-           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Ana\bibnamedelimb Beatriz\bibnamedelima Soares},
+           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim S\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=5045d44937216745ea2fbe0ddde01810}{%
+        {{un=0,uniquepart=base,hash=dc67ca02ecff8d47fce33ccae9074c88}{%
+           family={Volpi},
+           familyi={V\bibinitperiod},
+           given={Maria\bibnamedelimb Paula\bibnamedelima Cardeal},
+           giveni={M\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f5d316ccfdc1a705b9cf9b1a419e9901}{%
+           family={Mockaitis},
+           familyi={M\bibinitperiod},
+           given={Gustavo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5d5b3079b28f8925d728c40cfd8fd5b0}{%
+           family={Moura},
+           familyi={M\bibinitperiod},
+           given={Rafael\bibnamedelima Brito},
+           giveni={R\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=62319184303e08883084253f1afdc430}{%
            family={Rodriguez},
            familyi={R\bibinitperiod},
-           given={Renata},
-           giveni={R\bibinitperiod},
+           given={Renata\bibnamedelima Piacentini},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=a67920b967572837b5bad044043b9411}{%
-           family={Fuess},
-           familyi={F\bibinitperiod},
-           given={Lucas\bibnamedelima Tadeu},
-           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=28e88dd8f7d5e927fe11cf4b385d4277}{%
-           family={Holm-Nielsen},
-           familyi={H\bibinithyphendelim N\bibinitperiod},
-           given={Jens\bibnamedelima Bo},
-           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=d8a83416d1ffd7ca286d2b4beebf0085}{%
+        {{un=0,uniquepart=base,hash=b324bc30f33cde25ce0f844d4007c842}{%
            family={Moraes},
            familyi={M\bibinitperiod},
-           given={Bruna},
-           giveni={B\bibinitperiod},
+           given={Bruna\bibnamedelimb de\bibnamedelima Souza},
+           giveni={B\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim S\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{88b5f12f9f73bdb7d466c7c00e713947}
-      \strng{fullhash}{1630468c28a8fde445ded64dec516bd8}
-      \strng{fullhashraw}{1630468c28a8fde445ded64dec516bd8}
-      \strng{bibnamehash}{88b5f12f9f73bdb7d466c7c00e713947}
-      \strng{authorbibnamehash}{88b5f12f9f73bdb7d466c7c00e713947}
-      \strng{authornamehash}{88b5f12f9f73bdb7d466c7c00e713947}
-      \strng{authorfullhash}{1630468c28a8fde445ded64dec516bd8}
-      \strng{authorfullhashraw}{1630468c28a8fde445ded64dec516bd8}
+      \strng{namehash}{29f6359d40aef90cb3200f1758a7196c}
+      \strng{fullhash}{776df56598a34a78171b01dfb26d3e91}
+      \strng{fullhashraw}{776df56598a34a78171b01dfb26d3e91}
+      \strng{bibnamehash}{29f6359d40aef90cb3200f1758a7196c}
+      \strng{authorbibnamehash}{29f6359d40aef90cb3200f1758a7196c}
+      \strng{authornamehash}{29f6359d40aef90cb3200f1758a7196c}
+      \strng{authorfullhash}{776df56598a34a78171b01dfb26d3e91}
+      \strng{authorfullhashraw}{776df56598a34a78171b01dfb26d3e91}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{howpublished}{SSRN}
-      \field{month}{2}
-      \field{note}{Preprint, posted 27 Feb 2026}
-      \field{title}{Biogas production from the anaerobic co-digestion of agro-industrial wastes: operation of a s-{CSTR} reactor under simulated sugarcane season and off-season conditions}
-      \field{year}{2026}
+      \field{abstract}{Biogas is a bioenergetic mixture of gases obtained through anaerobic digestion (AD) of complex organic matter. This organic matter may be present in urban, industrial, and agricultural residues. The integration of these resources into co-digestion systems can increase methane productivity by optimizing the nutrient balance for AD. Therefore, identifying potential substrates for AD is crucial for optimizing and managing this process. This study aimed to use cattle manure (CM) and blood water (BW) as potential co-substrates for co-digestion with sugarcane vinasse (V) by assessing the biochemical methane potential (BMP) of mono- and co-digestion systems. Kinetic adjustment was conducted to understand the dynamics of the system, and the energy potential was estimated based on the lower heating value of methane. The BMP of V mono-digestion reached 49.67 NmLCH$_4$ g$^{-1}$VS, whereas that of CM reached 119.93 NmLCH$_4$ g$^{-1}$VS. For co-digestion systems, the mixture V-67 + BW-33 (67\% of the mixture are composed of V and 33\% of the mixture are composed of BW; volume by volume---v/v) reached the highest BMP of 369.47 NmLCH$_4$ g$^{-1}$VS, representing an increase of 87\%, in relation to the V mono-digestion. For the tests with the three substrates, the best condition in terms of methane production was in the proportion V-16.5 + CM-67 + BW-16.5 (245.13 NmLCH$_4$ g$^{-1}$VS), resulting in an increase of 80\% and 51\% in comparison to the mono-digestion of V and CM, respectively. In kinetic modeling, the Gompertz model fits the experimental data well. These results highlight the potential of the sugarcane industry integration with livestock farming.}
+      \field{issn}{2190-6823}
+      \field{journaltitle}{Biomass Conversion and Biorefinery}
+      \field{month}{9}
+      \field{number}{18}
+      \field{title}{Assessment of methane production through co-digestion of biomass from the sugarcane and livestock sectors}
+      \field{volume}{15}
+      \field{year}{2025}
+      \field{pages}{25433\bibrangedash 25448}
+      \range{pages}{16}
       \verb{doi}
-      \verb 10.2139/ssrn.6315202
+      \verb 10.1007/s13399-025-06866-1
       \endverb
       \verb{urlraw}
-      \verb https://ssrn.com/abstract=6315202
+      \verb https://doi.org/10.1007/s13399-025-06866-1
       \endverb
       \verb{url}
-      \verb https://ssrn.com/abstract=6315202
+      \verb https://doi.org/10.1007/s13399-025-06866-1
       \endverb
     \endentry
     \entry{albizzati2021}{article}{}{}
@@ -348,6 +362,7 @@
       \field{abstract}{The European Union generates an estimated 58 million tonnes of food waste annually, with significant environmental, social, and economic implications. To address this issue, the EU has established a monitoring framework and introduced binding food waste reduction targets. This article presents the latest version of the Food System Material Flow Analysis (FS MFA) model, a detailed tool for estimating food waste generation in EU Member States, and compares FS MFA model estimates with Member State-reported data, revealing a good degree of similarity, despite differences in methodology and data sources. However, discrepancies highlight the need for model refinement and improved data collection and harmonization. The article recommends that Member States enhance data robustness through primary data collection, industry collaboration, and novel technologies like blockchain and mobile crowdsensing. An improved understanding of food waste generation and the development of effective measurement and reporting tools can support the reduction of food waste in line with Sustainable Development Goal 12.3, thus enabling the transition to a sustainable food system.}
       \field{issn}{0956-053X}
       \field{journaltitle}{Waste Management}
+      \field{note}{Available online October 2026; assigned to volume 227 (2027)}
       \field{title}{Assessing food waste generation in the EU: a comparison of the food system material flow analysis model with Member State-reported data}
       \field{volume}{227}
       \field{year}{2027}
