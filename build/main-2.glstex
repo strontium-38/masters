@@ -33,9 +33,17 @@ type={units}}%
 {kilo prefix (10\textsuperscript{3})}
 
 
+\bibglsnewsymbol{deci}%
+{symbol={d},
+sort={03|},
+type={units}}%
+{d}%
+{deci prefix (10\textsuperscript{-1})}
+
+
 \bibglsnewsymbol{milli}%
 {symbol={m},
-sort={03|},
+sort={04|},
 type={units}}%
 {m}%
 {milli prefix (10\textsuperscript{-3})}
@@ -43,7 +51,7 @@ type={units}}%
 
 \bibglsnewsymbol{tonne}%
 {symbol={\unit{\tonne}},
-sort={04|},
+sort={05|},
 type={units}}%
 {\unit{\tonne}}%
 {metric tonne (\qty[exponent-mode = scientific]{1000}{\kilo\gram})}
@@ -51,7 +59,7 @@ type={units}}%
 
 \bibglsnewsymbol{gram}%
 {symbol={\unit{\gram}},
-sort={05|},
+sort={06|},
 type={units}}%
 {\unit{\gram}}%
 {gram}
@@ -59,7 +67,7 @@ type={units}}%
 
 \bibglsnewsymbol{litre}%
 {symbol={\unit{\litre}},
-sort={06|},
+sort={07|},
 type={units}}%
 {\unit{\litre}}%
 {litre}
@@ -67,7 +75,7 @@ type={units}}%
 
 \bibglsnewsymbol{metre}%
 {symbol={\unit{\metre}},
-sort={07|},
+sort={08|},
 type={units}}%
 {\unit{\metre}}%
 {metre}
@@ -75,7 +83,7 @@ type={units}}%
 
 \bibglsnewsymbol{percent}%
 {symbol={\unit{\percent}},
-sort={08|},
+sort={09|},
 type={units}}%
 {\unit{\percent}}%
 {percentage}
@@ -83,7 +91,7 @@ type={units}}%
 
 \bibglsnewsymbol{degC}%
 {symbol={\unit{\celsius}},
-sort={09|},
+sort={10|},
 type={units}}%
 {\unit{\celsius}}%
 {degrees Celsius}
@@ -91,7 +99,7 @@ type={units}}%
 
 \bibglsnewsymbol{minute}%
 {symbol={\unit{\minute}},
-sort={10|},
+sort={11|},
 type={units}}%
 {\unit{\minute}}%
 {minute}
@@ -99,7 +107,7 @@ type={units}}%
 
 \bibglsnewsymbol{hour}%
 {symbol={\unit{\hour}},
-sort={11|},
+sort={12|},
 type={units}}%
 {\unit{\hour}}%
 {hour}
@@ -107,7 +115,7 @@ type={units}}%
 
 \bibglsnewsymbol{day}%
 {symbol={\unit{\day}},
-sort={12|},
+sort={13|},
 type={units}}%
 {\unit{\day}}%
 {day}
@@ -115,7 +123,7 @@ type={units}}%
 
 \bibglsnewsymbol{year}%
 {symbol={\unit{\yr}},
-sort={13|},
+sort={14|},
 type={units}}%
 {\unit{\yr}}%
 {year}
@@ -123,23 +131,23 @@ type={units}}%
 
 \bibglsnewsymbol{dil}%
 {symbol={\unit{\dil}},
-sort={14|},
+sort={15|},
 type={units}}%
 {\unit{\dil}}%
 {dilution factor ($X$ times)}
 
 
 \bibglsnewsymbol{nml}%
-{symbol={\unit{\nml}},
-sort={15|},
+{symbol={\unit{\NL}},
+sort={16|},
 type={units}}%
-{\unit{\nml}}%
-{normalised millilitre (at standard conditions)}
+{\unit{\NL}}%
+{normalised litre (at standard conditions)}
 
 
 \bibglsnewsymbol{volume}%
 {symbol={v},
-sort={16|},
+sort={18|},
 type={units}}%
 {v}%
 {volume}
@@ -147,7 +155,7 @@ type={units}}%
 
 \bibglsnewsymbol{weight}%
 {symbol={w},
-sort={17|},
+sort={19|},
 type={units}}%
 {w}%
 {weight}
@@ -155,7 +163,7 @@ type={units}}%
 
 \bibglsnewsymbol{molarity}%
 {symbol={\unit{\molar}},
-sort={18|},
+sort={20|},
 type={units}}%
 {\unit{\molar}}%
 {molarity}
@@ -163,7 +171,7 @@ type={units}}%
 
 \bibglsnewsymbol{gforce}%
 {symbol={\unit{\gforce}},
-sort={19|},
+sort={21|},
 type={units}}%
 {\unit{\gforce}}%
 {relative centrifugal force}

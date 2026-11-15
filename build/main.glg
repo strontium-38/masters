@@ -60,6 +60,7 @@ Default encoding: not set
 Assuming encoding: UTF-8
 Reading glossaries/units.bib
 Encoding: UTF-8
+Error: units.bib:152: Repeated entry 'nml'
 Parsing bib files for resource main-3.glstex.
 Default encoding: not set
 Assuming encoding: UTF-8
@@ -76,6 +77,7 @@ Default encoding: not set
 Assuming encoding: UTF-8
 Reading glossaries/units.bib
 Encoding: UTF-8
+Error: units.bib:152: Repeated entry 'pt.nml'
 Cross-resource references allowed.
 Processing resource main.glstex.
 Warning: Entry 'ta' has potentially nested link text in field: long
@@ -180,6 +182,7 @@ Writing build/./main-2.glstex
 Encoding: UTF-8
 mega
 kilo
+deci
 milli
 tonne
 gram
@@ -197,7 +200,7 @@ volume
 weight
 molarity
 gforce
-19 entries written to build/./main-2.glstex.
+20 entries written to build/./main-2.glstex.
 Selecting entries for resource main-3.glstex.
 Added dependent: pt.alk
 Writing build/./main-3.glstex
@@ -229,6 +232,7 @@ Writing build/./main-5.glstex
 Encoding: UTF-8
 pt.mega
 pt.kilo
+pt.deci
 pt.milli
 pt.tonne
 pt.gram
@@ -246,5 +250,5 @@ pt.volume
 pt.weight
 pt.molarity
 pt.gforce
-19 entries written to build/./main-5.glstex.
-96 entries written in total.
+20 entries written to build/./main-5.glstex.
+98 entries written in total.
