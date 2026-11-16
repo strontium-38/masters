@@ -177,6 +177,64 @@
       \field{type}{mathesis}
       \field{year}{2025}
     \endentry
+    \entry{apha2023}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=0c6a1bc157016b7e57a1e4218546dc2b}{%
+           family={{American Public Health Association}},
+           familyi={A\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=8795722480ae1731d01d59a19b4fbf26}{%
+           family={{American Water Works Association}},
+           familyi={A\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=ab41aaf71160c38cdedd458d6572946c}{%
+           family={{Water Environment Federation}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=01dcb05093e80de67f4a92f0090354ed}{%
+           family={Lipps},
+           familyi={L\bibinitperiod},
+           given={William\bibnamedelima C.},
+           giveni={W\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=2d3b60acecec414ad9eef18ce0245ea1}{%
+           family={Braun-Howland},
+           familyi={B\bibinithyphendelim H\bibinitperiod},
+           given={Ellen\bibnamedelima B.},
+           giveni={E\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=54b940e02a3fe3e8a905d17fa9ea3de0}{%
+           family={Baxter},
+           familyi={B\bibinitperiod},
+           given={Terry\bibnamedelima E.},
+           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {American Public Health Association, American Water Works Association,}%
+        {Water Environment Federation}%
+      }
+      \strng{namehash}{455a68fdbc47c1183bc97e62009f9898}
+      \strng{fullhash}{455a68fdbc47c1183bc97e62009f9898}
+      \strng{fullhashraw}{455a68fdbc47c1183bc97e62009f9898}
+      \strng{bibnamehash}{455a68fdbc47c1183bc97e62009f9898}
+      \strng{authorbibnamehash}{455a68fdbc47c1183bc97e62009f9898}
+      \strng{authornamehash}{455a68fdbc47c1183bc97e62009f9898}
+      \strng{authorfullhash}{455a68fdbc47c1183bc97e62009f9898}
+      \strng{authorfullhashraw}{455a68fdbc47c1183bc97e62009f9898}
+      \strng{editorbibnamehash}{ba2e4cf55751c608733d61770632fef5}
+      \strng{editornamehash}{ba2e4cf55751c608733d61770632fef5}
+      \strng{editorfullhash}{ba2e4cf55751c608733d61770632fef5}
+      \strng{editorfullhashraw}{ba2e4cf55751c608733d61770632fef5}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{24th}
+      \field{isbn}{978-0-87553-299-8}
+      \field{title}{Standard Methods for the Examination of Water and Wastewater}
+      \field{year}{2023}
+      \field{pages}{1536}
+      \range{pages}{1}
+    \endentry
     \entry{anand2012}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=2bbb677e91f597ec263987a91e6bc919}{%
@@ -298,9 +356,6 @@
       \list{language}{1}{%
         {en}%
       }
-      \list{publisher}{1}{%
-        {scielocl}%
-      }
       \strng{namehash}{9882216cb05f2da7303e05c9e492502c}
       \strng{fullhash}{9882216cb05f2da7303e05c9e492502c}
       \strng{fullhashraw}{9882216cb05f2da7303e05c9e492502c}
@@ -317,7 +372,8 @@
       \field{labeltitlesource}{title}
       \field{issn}{0717-3458}
       \field{journaltitle}{Electronic Journal of Biotechnology}
-      \field{month}{07}
+      \field{month}{7}
+      \field{number}{3}
       \field{title}{Effect of temperature on the anaerobic digestion of palm oil mill effluent}
       \field{volume}{10}
       \field{year}{2007}
@@ -372,7 +428,7 @@
       \field{pages}{115928}
       \range{pages}{1}
       \verb{doi}
-      \verb https://doi.org/10.1016/j.wasman.2026.115928
+      \verb 10.1016/j.wasman.2026.115928
       \endverb
       \verb{urlraw}
       \verb https://www.sciencedirect.com/science/article/pii/S0956053X26005982
@@ -641,7 +697,7 @@
       \field{pages}{821\bibrangedash 826}
       \range{pages}{6}
       \verb{doi}
-      \verb https://doi.org/10.1016/j.rser.2010.07.042
+      \verb 10.1016/j.rser.2010.07.042
       \endverb
       \verb{urlraw}
       \verb https://www.sciencedirect.com/science/article/pii/S1364032110002224
@@ -650,52 +706,6 @@
       \verb https://www.sciencedirect.com/science/article/pii/S1364032110002224
       \endverb
       \keyw{Anaerobic digestion,Solid fermentation,Dry digester,Biomass,Biogas}
-    \endentry
-    \entry{apha2023}{book}{}{}
-      \name{editor}{3}{}{%
-        {{un=0,uniquepart=base,hash=01dcb05093e80de67f4a92f0090354ed}{%
-           family={Lipps},
-           familyi={L\bibinitperiod},
-           given={William\bibnamedelima C.},
-           giveni={W\bibinitperiod\bibinitdelim C\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=2d3b60acecec414ad9eef18ce0245ea1}{%
-           family={Braun-Howland},
-           familyi={B\bibinithyphendelim H\bibinitperiod},
-           given={Ellen\bibnamedelima B.},
-           giveni={E\bibinitperiod\bibinitdelim B\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=54b940e02a3fe3e8a905d17fa9ea3de0}{%
-           family={Baxter},
-           familyi={B\bibinitperiod},
-           given={Terry\bibnamedelima E.},
-           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{publisher}{2}{%
-        {American Public Health Association, American Water Works Association,}%
-        {Water Environment Federation}%
-      }
-      \strng{namehash}{ba2e4cf55751c608733d61770632fef5}
-      \strng{fullhash}{ba2e4cf55751c608733d61770632fef5}
-      \strng{fullhashraw}{ba2e4cf55751c608733d61770632fef5}
-      \strng{bibnamehash}{ba2e4cf55751c608733d61770632fef5}
-      \strng{editorbibnamehash}{ba2e4cf55751c608733d61770632fef5}
-      \strng{editornamehash}{ba2e4cf55751c608733d61770632fef5}
-      \strng{editorfullhash}{ba2e4cf55751c608733d61770632fef5}
-      \strng{editorfullhashraw}{ba2e4cf55751c608733d61770632fef5}
-      \field{sortinit}{L}
-      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{editor}
-      \field{labeltitlesource}{title}
-      \field{edition}{24th}
-      \field{isbn}{978-0-87553-299-8}
-      \field{title}{Standard Methods for the Examination of Water and Wastewater}
-      \field{year}{2023}
-      \field{pages}{1536}
-      \range{pages}{1}
     \endentry
     \entry{longanesi2016}{thesis}{}{}
       \name{author}{1}{}{%
@@ -797,7 +807,7 @@
       \field{pages}{123359}
       \range{pages}{1}
       \verb{doi}
-      \verb https://doi.org/10.1016/j.biortech.2020.123359
+      \verb 10.1016/j.biortech.2020.123359
       \endverb
       \verb{urlraw}
       \verb https://www.sciencedirect.com/science/article/pii/S0960852420306313
@@ -936,8 +946,8 @@
            given={Noridah\bibnamedelima Binti},
            giveni={N\bibinitperiod\bibinitdelim B\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=fa04ec5fb8e2a8016dfb3f00e16b914a}{%
-           family={Al–Swai},
+        {{un=0,uniquepart=base,hash=4d8533816b29d7f1197a573886dc66a6}{%
+           family={Al-Swai},
            familyi={A\bibinithyphendelim S\bibinitperiod},
            given={Basem\bibnamedelima M.},
            giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
@@ -956,13 +966,13 @@
            givenun=0}}%
       }
       \strng{namehash}{4e2155043f390d49b7a6b3d0a58a6e0d}
-      \strng{fullhash}{129b0db4004291a9587d35006398b9ae}
-      \strng{fullhashraw}{129b0db4004291a9587d35006398b9ae}
+      \strng{fullhash}{c99dca40d96fb1d59df7619662ca6d20}
+      \strng{fullhashraw}{c99dca40d96fb1d59df7619662ca6d20}
       \strng{bibnamehash}{4e2155043f390d49b7a6b3d0a58a6e0d}
       \strng{authorbibnamehash}{4e2155043f390d49b7a6b3d0a58a6e0d}
       \strng{authornamehash}{4e2155043f390d49b7a6b3d0a58a6e0d}
-      \strng{authorfullhash}{129b0db4004291a9587d35006398b9ae}
-      \strng{authorfullhashraw}{129b0db4004291a9587d35006398b9ae}
+      \strng{authorfullhash}{c99dca40d96fb1d59df7619662ca6d20}
+      \strng{authorfullhashraw}{c99dca40d96fb1d59df7619662ca6d20}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{extradatescope}{labelyear}
@@ -978,7 +988,7 @@
       \field{pages}{109513}
       \range{pages}{1}
       \verb{doi}
-      \verb https://doi.org/10.1016/j.biombioe.2026.109513
+      \verb 10.1016/j.biombioe.2026.109513
       \endverb
       \verb{urlraw}
       \verb https://www.sciencedirect.com/science/article/pii/S096195342600588X
