@@ -4,6 +4,9 @@
 \contentsline {chapter}{\numberline {III}Resumo}{iv}{section*.6}%
 \babel@toc {portuguese}{}\relax 
 \babel@toc {english}{}\relax 
+\contentsline {chapter}{List of Abbreviations}{xii}{section*.7}%
+\contentsline {chapter}{List of Symbols}{xiv}{section*.9}%
+\contentsline {chapter}{List of Units}{xv}{section*.11}%
 \contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
 \contentsline {chapter}{\numberline {2}Objectives}{4}{chapter.2}%
 \contentsline {section}{\numberline {2.1}General Objectives}{4}{section.2.1}%

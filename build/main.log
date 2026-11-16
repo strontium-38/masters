@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/nixos.org)  (format=lualatex 1980.1.1)  15 NOV 2026 17:39
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/nixos.org)  (format=lualatex 1980.1.1)  16 NOV 2026 13:04
  system commands enabled.
 **main.tex
 (./main.tex
@@ -3239,7 +3239,7 @@ Package hyperref Info: Link coloring ON on input line 21.
 
 (/nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-t
 exmfdist/tex/latex/elements/elements_names_english.def) (./cover.tex
-<assets/logos/logo_esa.png, id=220, 619.71526pt x 153.2124pt>
+<assets/logos/logo_esa.png, id=228, 619.71526pt x 153.2124pt>
 File: assets/logos/logo_esa.png Graphic file (type png)
 <use assets/logos/logo_esa.png>
 Package luatex.def Info: assets/logos/logo_esa.png  used on input line 10.
@@ -3253,7 +3253,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `STIXTwoMath' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-<assets/logos/UTFPR_logo.png, id=221, 2341.74875pt x 877.2775pt>
+<assets/logos/UTFPR_logo.png, id=229, 2341.74875pt x 877.2775pt>
 File: assets/logos/UTFPR_logo.png Graphic file (type png)
 <use assets/logos/UTFPR_logo.png>
 Package luatex.def Info: assets/logos/UTFPR_logo.png  used on input line 15.
@@ -3294,20 +3294,20 @@ warning  (pdf backend): ignoring duplicate destination with the name 'page.i'
 \tf@toc=\write8
 
 \openout8 = main.toc
- [7]
+ [7] [8]
 (./build/main.lof
 Overfull \hbox (6.70424pt too wide) in paragraph at lines 7--7
  [][] [][][]\TU/LiberationSerif(0)/m/n/12 Crude glyc-erol from biodiesel pro-duc
 -tion (Adapted from: [][]Gar-la-p-ati, Shankar, 
  []
 
-[8
+[9
 
 ])
 \tf@lof=\write9
 
 \openout9 = main.lof
- [9] (./build/main.lot
+ [10] (./build/main.lot
 Overfull \hbox (0.77596pt too wide) in paragraph at lines 9--9
  [][] [][][]\TU/LiberationSerif(0)/m/n/12 Nu-tri-ents added to the sub-strate an
 d there dosages. (Adapted from: [][]Alqudah[][] 
@@ -3317,16 +3317,16 @@ d there dosages. (Adapted from: [][]Alqudah[][]
 \tf@lot=\write10
 
 \openout10 = main.lot
- [10
+ [11
 
-] [11
-
-
-
-] [12] [13
+] [12
 
 
-] [14
+
+] [13] [14
+
+
+] [15
 
 
 ]
@@ -3499,20 +3499,20 @@ Missing character: There is no ; (U+003B) in font nullfont!
 ]
 warning  (file assets/photos/ampts/ampts.jpg) (readjpg): Exif resolution 72dpi x
  72dpi differs from the input resolution 96dpi x 96dpi
-<assets/photos/ampts/ampts.jpg, id=1241, 2312.64pt x 2500.34125pt>
+<assets/photos/ampts/ampts.jpg, id=1253, 2312.64pt x 2500.34125pt>
 File: assets/photos/ampts/ampts.jpg Graphic file (type jpg)
 <use assets/photos/ampts/ampts.jpg>
 Package luatex.def Info: assets/photos/ampts/ampts.jpg  used on input line 117.
 
 (luatex.def)             Requested size: 192.0548pt x 207.62366pt.
-<assets/photos/ampts/ampts_co2.jpg, id=1242, 2312.64pt x 4111.36pt>
+<assets/photos/ampts/ampts_co2.jpg, id=1254, 2312.64pt x 4111.36pt>
 File: assets/photos/ampts/ampts_co2.jpg Graphic file (type jpg)
 <use assets/photos/ampts/ampts_co2.jpg>
 Package luatex.def Info: assets/photos/ampts/ampts_co2.jpg  used on input line 
 124.
 (luatex.def)             Requested size: 123.71973pt x 219.94618pt.
 [19]
-<assets/photos/ampts/ampts_sys-print.png, id=1249, 651.18282pt x 627.09282pt>
+<assets/photos/ampts/ampts_sys-print.png, id=1261, 651.18282pt x 627.09282pt>
 File: assets/photos/ampts/ampts_sys-print.png Graphic file (type png)
 <use assets/photos/ampts/ampts_sys-print.png>
 Package luatex.def Info: assets/photos/ampts/ampts_sys-print.png  used on input
@@ -3536,12 +3536,31 @@ Overfull \hbox (5.79388pt too wide) in paragraph at lines 199--199
 
 
 
-] [28
+]
+Overfull \hbox (1.33997pt too wide) in alignment at lines 62--62
+ [][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (1.33997pt too wide) in alignment at lines 62--62
+ [][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (1.33997pt too wide) in alignment at lines 62--62
+ [][][][][][][][][][][][] 
+ []
+
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table 5.1 on input line 62.
+
+[28
 
 ]
 warning  (file assets/photos/reactor/reator-19-5.jpg) (readjpg): Exif resolution
  72dpi x 72dpi differs from the input resolution 96dpi x 96dpi
-<assets/photos/reactor/reator-19-5.jpg, id=1563, 1689.31125pt x 2664.95625pt>
+<assets/photos/reactor/reator-19-5.jpg, id=1575, 1689.31125pt x 2664.95625pt>
 File: assets/photos/reactor/reator-19-5.jpg Graphic file (type jpg)
 <use assets/photos/reactor/reator-19-5.jpg>
 Package luatex.def Info: assets/photos/reactor/reator-19-5.jpg  used on input l
@@ -3550,7 +3569,7 @@ ine 165.
 
 warning  (file assets/photos/reactor/reator-22-5.jpg) (readjpg): Exif resolution
  72dpi x 72dpi differs from the input resolution 96dpi x 96dpi
-<assets/photos/reactor/reator-22-5.jpg, id=1564, 1870.99pt x 3112.62875pt>
+<assets/photos/reactor/reator-22-5.jpg, id=1576, 1870.99pt x 3112.62875pt>
 File: assets/photos/reactor/reator-22-5.jpg Graphic file (type jpg)
 <use assets/photos/reactor/reator-22-5.jpg>
 Package luatex.def Info: assets/photos/reactor/reator-22-5.jpg  used on input l
@@ -3561,14 +3580,14 @@ ine 172.
 ]
 warning  (file assets/photos/reactor/reator-limp-seco-24-8.jpg) (readjpg): Exif 
 resolution 72dpi x 72dpi differs from the input resolution 96dpi x 96dpi
-<assets/photos/reactor/reator-limp-seco-24-8.jpg, id=1573, 2312.64pt x 3490.038
+<assets/photos/reactor/reator-limp-seco-24-8.jpg, id=1585, 2312.64pt x 3490.038
 76pt>
 File: assets/photos/reactor/reator-limp-seco-24-8.jpg Graphic file (type jpg)
 <use assets/photos/reactor/reator-limp-seco-24-8.jpg>
 Package luatex.def Info: assets/photos/reactor/reator-limp-seco-24-8.jpg  used 
 on input line 186.
 (luatex.def)             Requested size: 106.69783pt x 160.98573pt.
-<assets/photos/reactor/reator-limp-agua-24-8.jpg, id=1574, 2312.64pt x 4111.36p
+<assets/photos/reactor/reator-limp-agua-24-8.jpg, id=1586, 2312.64pt x 4111.36p
 t>
 File: assets/photos/reactor/reator-limp-agua-24-8.jpg Graphic file (type jpg)
 <use assets/photos/reactor/reator-limp-agua-24-8.jpg>
@@ -3757,8 +3776,11 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 
 
-] [51] [52] [53] (./build/main.aux
-(./build/sections/frontmatter/acknowledgements.aux)
+] [51] [52] [53]
+
+Package longtable Warning: Table widths have changed. Rerun LaTeX.
+
+(./build/main.aux (./build/sections/frontmatter/acknowledgements.aux)
 (./build/sections/frontmatter/abstract.aux)
 (./build/sections/frontmatter/resumo.aux)
 (./build/sections/chapters/01_introduction.aux)
@@ -3771,23 +3793,40 @@ Package microtype Info: Loading generic protrusion settings for font family
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 141DA2CFC29631F643B152FDE76E0AF1;9726.
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: 1C28F333B1B5B00CD4DADA5F9CF3D61D;10029
+(rerunfilecheck)             After:  3AC9063C4522B21BF8F1726739BC96CB;10125.
+
+Package biblatex Warning: Please rerun LaTeX.
+(biblatex)                Page breaks have changed.
+
 Package logreq Info: Writing requests to 'main.run.xml'.
 
 \openout1 = main.run.xml
 )
 
 Here is how much of LuaTeX's memory you used:
- 84631 strings out of 476076
- 477084,8504848 words of node,token memory allocated
+ 84501 strings out of 476076
+ 477088,8504848 words of node,token memory allocated
  1765 words of node memory still in use:
    7 hlist, 2 vlist, 2 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_ke
 rn, 4 glyph, 198 attribute, 123 glue_spec, 100 attribute_list, 2 write, 49 pdf_a
 ction nodes
-   avail lists: 1:14,2:78605,3:49170,4:499,5:284,6:492,7:8016,8:86,9:3729,10:217
+   avail lists: 1:11,2:78605,3:49170,4:499,5:304,6:492,7:8016,8:86,9:3729,10:125
 ,11:762,12:2
- 104723 multiletter control sequences out of 65536+600000
+ 104592 multiletter control sequences out of 65536+600000
  143 fonts using 81093399 bytes
  110i,25n,152p,5815b,6201s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
@@ -3831,10 +3870,10 @@ fonts-2.1.5/share/fonts/truetype/LiberationSerif-Regular.ttf></nix/store/6wkcdiy
 nh2rgqwlljcg4h9iljf5q9zi1-liberation-fonts-2.1.5/share/fonts/truetype/Liberation
 Serif-Italic.ttf></nix/store/6wkcdiynh2rgqwlljcg4h9iljf5q9zi1-liberation-fonts-2
 .1.5/share/fonts/truetype/LiberationSerif-Bold.ttf>
-Output written on main.pdf (68 pages, 11448292 bytes).
+Output written on main.pdf (69 pages, 11449067 bytes).
 
-PDF statistics: 2067 PDF objects out of 2073 (max. 8388607)
- 1708 compressed objects within 18 object streams
- 293 named destinations out of 1000 (max. 131072)
- 440 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 2080 PDF objects out of 2487 (max. 8388607)
+ 1720 compressed objects within 18 object streams
+ 294 named destinations out of 1000 (max. 131072)
+ 456 words of extra memory for PDF output out of 10000 (max. 100000000)
 
