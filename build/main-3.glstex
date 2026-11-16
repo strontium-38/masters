@@ -27,13 +27,6 @@ type={abbreviations-pt}}%
 \glsxtrfieldlistadd{pt.vfa}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{iii}}
 
 
-\bibglsnewabbreviation{pt.alk}%
-{sort={Alc|},
-type={abbreviations-pt}}%
-{Alc}%
-{alcalinidade}
-
-
 \bibglsnewabbreviation{pt.ampts}%
 {location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{iii}},
 sort={AMPTS|II|},
@@ -48,7 +41,7 @@ type={abbreviations-pt}}%
 sort={AT|},
 type={abbreviations-pt}}%
 {AT}%
-{\gls{pt.alk} total}
+{\glsentrylong{alk} total}
 \glsxtrfieldlistadd{pt.ta}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{iii}}
 
 

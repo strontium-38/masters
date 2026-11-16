@@ -30,37 +30,37 @@ type={symbols}}%
 
 \bibglsnewsymbol{ca_hco3}%
 {symbol={\ce{Ca(HCO3)2}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{22}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{21}},
 sort={Ca|HCO3|2|},
 type={symbols}}%
 {\ce{Ca(HCO3)2}}%
 {Calcium bicarbonate}
-\glsxtrfieldlistadd{ca_hco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{22}}
+\glsxtrfieldlistadd{ca_hco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{21}}
 
 
 \bibglsnewsymbol{caco3}%
 {symbol={\ce{CaCO3}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{24}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{23}},
 sort={CaCO3|},
 type={symbols}}%
 {\ce{CaCO3}}%
 {Calcium carbonate}
-\glsxtrfieldlistadd{caco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{24}}
+\glsxtrfieldlistadd{caco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{23}}
 
 
 \bibglsnewsymbol{ch3cooh}%
 {symbol={\ce{CH3COOH}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{24}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{23}},
 sort={CH3COOH|},
 type={symbols}}%
 {\ce{CH3COOH}}%
 {Acetic acid}
-\glsxtrfieldlistadd{ch3cooh}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{24}}
+\glsxtrfieldlistadd{ch3cooh}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{23}}
 
 
 \bibglsnewsymbol{ch4}%
 {symbol={\ce{CH4}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{9}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{10}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{19}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{31}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{32}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{34}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{36}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{38}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\delimR \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{9}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{10}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{18}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{30}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{31}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{33}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{35}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{37}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{41}\delimR \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
 sort={CH4|},
 type={symbols}}%
 {\ce{CH4}}%
@@ -71,12 +71,13 @@ type={symbols}}%
 \glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{9}}
 \glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{10}}
 \glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{13}}
-\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{19}}
+\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{18}}
+\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{30}}
 \glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{31}}
-\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{32}}
-\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{34}}
-\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{36}}
-\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{38}}
+\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{33}}
+\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{35}}
+\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{37}}
+\glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{41}}
 \glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{42}}
 \glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{43}}
 \glsxtrfieldlistadd{ch4}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{44}}
@@ -88,7 +89,7 @@ type={symbols}}%
 
 \bibglsnewsymbol{cn_ratio}%
 {symbol={C/N},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{11}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{19}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{46}\delimR \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{11}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{18}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{45}\delimR \glsnoidxdisplayloc{}{page}{glsnumberformat}{47}},
 sort={cn\bibglsunderscorechar ratio|},
 type={symbols}}%
 {C/N}%
@@ -97,15 +98,15 @@ type={symbols}}%
 \glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{3}}
 \glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{11}}
 \glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{13}}
-\glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{19}}
+\glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{18}}
+\glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{45}}
 \glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{46}}
 \glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{47}}
-\glsxtrfieldlistadd{cn_ratio}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
 
 
 \bibglsnewsymbol{co2}%
 {symbol={\ce{CO2}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{9}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{10}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{19}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{9}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{10}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{18}},
 sort={CO2|},
 type={symbols}}%
 {\ce{CO2}}%
@@ -113,17 +114,17 @@ type={symbols}}%
 \glsxtrfieldlistadd{co2}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}}
 \glsxtrfieldlistadd{co2}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{9}}
 \glsxtrfieldlistadd{co2}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{10}}
-\glsxtrfieldlistadd{co2}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{19}}
+\glsxtrfieldlistadd{co2}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{18}}
 
 
 \bibglsnewsymbol{glucose}%
 {symbol={\ce{C6H12O6}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{22}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{21}},
 sort={glucose|},
 type={symbols}}%
 {\ce{C6H12O6}}%
 {Glucose}
-\glsxtrfieldlistadd{glucose}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{22}}
+\glsxtrfieldlistadd{glucose}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{21}}
 
 
 \bibglsnewsymbol{h2}%
@@ -159,16 +160,16 @@ type={symbols}}%
 
 \bibglsnewsymbol{khco3}%
 {symbol={\ce{KHCO3}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{18}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{19}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{22}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{40}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{17}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{18}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{21}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{39}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{47}},
 sort={KHCO3|},
 type={symbols}}%
 {\ce{KHCO3}}%
 {Potassium bicarbonate}
+\glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{17}}
 \glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{18}}
-\glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{19}}
-\glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{22}}
-\glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{40}}
-\glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
+\glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{21}}
+\glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{39}}
+\glsxtrfieldlistadd{khco3}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{47}}
 
 
 \bibglsnewsymbol{na2so4}%
@@ -204,7 +205,7 @@ type={symbols}}%
 
 \bibglsnewsymbol{vfa_alk}%
 {symbol={\glsentryshort{vfa}/\glsentryshort{ta}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{12}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{14}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{40}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{41}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{46}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{12}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{14}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{39}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{40}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{45}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{47}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
 sort={VFA|TA|},
 type={symbols}}%
 {\gls{vfa}/\gls{ta}}%
@@ -212,15 +213,16 @@ type={symbols}}%
 \glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}}
 \glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{12}}
 \glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{14}}
+\glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{39}}
 \glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{40}}
-\glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{41}}
-\glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{46}}
+\glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{45}}
+\glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{47}}
 \glsxtrfieldlistadd{vfa_alk}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
 
 
 \bibglsnewsymbol{vpv}%
 {symbol={\glsentryshort{volume}/\glsentryshort{volume}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{14}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{43}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{47}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{14}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{41}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{46}},
 sort={vpv|},
 type={symbols}}%
 {\gls{volume}/\gls{volume}}%
@@ -228,9 +230,9 @@ type={symbols}}%
 \glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{3}}
 \glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{13}}
 \glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{14}}
+\glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{41}}
 \glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{42}}
-\glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{43}}
-\glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{47}}
+\glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{46}}
 
 
 \bibglsnewsymbol{wpw}%

@@ -1,21 +1,21 @@
 [0] Config.pm:324> INFO - This is Biber 2.21 (beta)
 [0] Config.pm:327> INFO - Logfile is 'build/main.blg'
-[68] biber:342> INFO - === seg nov 16, 2026, 13:06:58
-[91] Biber.pm:421> INFO - Reading 'build/main.bcf'
-[177] Biber.pm:1002> INFO - Found 21 citekeys in bib section 0
-[192] Biber.pm:4487> INFO - Processing section 0
-[205] Biber.pm:4678> INFO - Looking for bibtex file 'references/references.bib' for section 0
-[207] bibtex.pm:1713> INFO - LaTeX decoding ...
-[234] bibtex.pm:1519> INFO - Found BibTeX data source 'references/references.bib'
-[419] Biber.pm:4678> INFO - Looking for bibtex file 'references/extras.bib' for section 0
-[419] bibtex.pm:1713> INFO - LaTeX decoding ...
-[421] bibtex.pm:1519> INFO - Found BibTeX data source 'references/extras.bib'
-[472] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[472] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[472] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
-[472] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[504] bbl.pm:676> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
-[517] bbl.pm:779> INFO - Output to build/main.bbl
-[517] Biber.pm:132> WARN - legacy month field 'October' in entry 'srimachai2025' is not an integer - this will probably not sort properly.
-[518] Biber.pm:132> WARN - I didn't find a database entry for crossref '10.4067/S0717-34582007000300005' in entry 'choorit2007' - ignoring (section 0)
-[518] Biber.pm:134> INFO - WARNINGS: 2
+[67] biber:342> INFO - === seg nov 16, 2026, 15:32:45
+[86] Biber.pm:421> INFO - Reading 'build/main.bcf'
+[172] Biber.pm:1002> INFO - Found 21 citekeys in bib section 0
+[188] Biber.pm:4487> INFO - Processing section 0
+[198] Biber.pm:4678> INFO - Looking for bibtex file 'references/references.bib' for section 0
+[200] bibtex.pm:1713> INFO - LaTeX decoding ...
+[228] bibtex.pm:1519> INFO - Found BibTeX data source 'references/references.bib'
+[407] Biber.pm:4678> INFO - Looking for bibtex file 'references/extras.bib' for section 0
+[408] bibtex.pm:1713> INFO - LaTeX decoding ...
+[410] bibtex.pm:1519> INFO - Found BibTeX data source 'references/extras.bib'
+[460] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[460] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[460] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
+[460] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[490] bbl.pm:676> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
+[506] bbl.pm:779> INFO - Output to build/main.bbl
+[507] Biber.pm:132> WARN - legacy month field 'October' in entry 'srimachai2025' is not an integer - this will probably not sort properly.
+[507] Biber.pm:132> WARN - I didn't find a database entry for crossref '10.4067/S0717-34582007000300005' in entry 'choorit2007' - ignoring (section 0)
+[507] Biber.pm:134> INFO - WARNINGS: 2
