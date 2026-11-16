@@ -125,12 +125,13 @@ type={abbreviations}}%
 
 
 \bibglsnewabbreviation{cod}%
-{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{13}},
+{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
 sort={COD|},
 type={abbreviations}}%
 {COD}%
 {chemical oxygen demand}
 \glsxtrfieldlistadd{cod}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{13}}
+\glsxtrfieldlistadd{cod}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
 
 
 \bibglsnewabbreviation{cstr}%
@@ -177,7 +178,7 @@ type={abbreviations}}%
 
 
 \bibglsnewabbreviation{fw}%
-{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{1}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{4}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{15}\delimR \glsnoidxdisplayloc{}{page}{glsnumberformat}{18}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{21}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{22}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{27}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{29}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{30}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{33}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{45}\delimR \glsnoidxdisplayloc{}{page}{glsnumberformat}{47}},
+{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{1}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{4}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{15}\delimR \glsnoidxdisplayloc{}{page}{glsnumberformat}{18}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{21}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{22}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{27}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{29}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{30}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{33}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{45}\delimR \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
 sort={FW|},
 type={abbreviations}}%
 {FW}%
@@ -200,6 +201,7 @@ type={abbreviations}}%
 \glsxtrfieldlistadd{fw}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{45}}
 \glsxtrfieldlistadd{fw}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{46}}
 \glsxtrfieldlistadd{fw}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{47}}
+\glsxtrfieldlistadd{fw}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
 
 
 \bibglsnewabbreviation{gl}%
@@ -238,7 +240,7 @@ type={abbreviations}}%
 
 
 \bibglsnewabbreviation{mong}%
-{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{7}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{8}},
+{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{7}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{8}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
 sort={MONG|},
 type={abbreviations}}%
 {MONG}%
@@ -246,6 +248,7 @@ type={abbreviations}}%
 \glsxtrfieldlistadd{mong}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{2}}
 \glsxtrfieldlistadd{mong}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{7}}
 \glsxtrfieldlistadd{mong}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{8}}
+\glsxtrfieldlistadd{mong}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
 
 
 \bibglsnewabbreviation{olr}%
@@ -272,7 +275,7 @@ type={abbreviations}}%
 
 
 \bibglsnewabbreviation{pgl}%
-{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{7}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{18}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{21}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{22}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{47}},
+{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{7}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{18}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{21}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{22}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{47}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
 sort={P-GL|},
 type={abbreviations}}%
 {P-GL}%
@@ -282,6 +285,7 @@ type={abbreviations}}%
 \glsxtrfieldlistadd{pgl}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{21}}
 \glsxtrfieldlistadd{pgl}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{22}}
 \glsxtrfieldlistadd{pgl}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{47}}
+\glsxtrfieldlistadd{pgl}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
 
 
 \bibglsnewabbreviation{ta}%
@@ -362,7 +366,7 @@ type={abbreviations}}%
 
 
 \bibglsnewabbreviation{vfa}%
-{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{4}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{9}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{10}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{12}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{14}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{20}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{33}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{39}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{45}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{46}},
+{location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{ii}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{2}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{4}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{9}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{10}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{12}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{14}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{20}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{33}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{39}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{45}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{46}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
 sort={VFA|},
 type={abbreviations}}%
 {VFA}%
@@ -380,6 +384,7 @@ type={abbreviations}}%
 \glsxtrfieldlistadd{vfa}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{42}}
 \glsxtrfieldlistadd{vfa}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{45}}
 \glsxtrfieldlistadd{vfa}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{46}}
+\glsxtrfieldlistadd{vfa}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
 
 
 \bibglsnewabbreviation{vs}%

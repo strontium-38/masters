@@ -59,7 +59,6 @@ Default encoding: not set
 Assuming encoding: UTF-8
 Reading glossaries/units.bib
 Encoding: UTF-8
-Error: units.bib:152: Repeated entry 'nml'
 Parsing bib files for resource main-3.glstex.
 Default encoding: not set
 Assuming encoding: UTF-8
@@ -75,7 +74,6 @@ Default encoding: not set
 Assuming encoding: UTF-8
 Reading glossaries/units.bib
 Encoding: UTF-8
-Error: units.bib:152: Repeated entry 'pt.nml'
 Cross-resource references allowed.
 Processing resource main.glstex.
 Processing resource main-1.glstex.
@@ -186,12 +184,13 @@ hour
 day
 year
 dil
+nl
 nml
 volume
 weight
 molarity
 gforce
-20 entries written to build/./main-2.glstex.
+21 entries written to build/./main-2.glstex.
 Selecting entries for resource main-3.glstex.
 Writing build/./main-3.glstex
 Encoding: UTF-8
@@ -234,10 +233,11 @@ pt.hour
 pt.day
 pt.year
 pt.dil
+pt.nl
 pt.nml
 pt.volume
 pt.weight
 pt.molarity
 pt.gforce
-20 entries written to build/./main-5.glstex.
-97 entries written in total.
+21 entries written to build/./main-5.glstex.
+99 entries written in total.

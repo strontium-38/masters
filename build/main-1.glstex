@@ -222,7 +222,7 @@ type={symbols}}%
 
 \bibglsnewsymbol{vpv}%
 {symbol={\glsentryshort{volume}/\glsentryshort{volume}},
-location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{14}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{41}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{46}},
+location={\glsnoidxdisplayloc{}{page}{glsnumberformat}{3}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{13}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{14}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{41}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{42}\bibglsdelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{46}\bibglslastDelimN \glsnoidxdisplayloc{}{page}{glsnumberformat}{48}},
 sort={vpv|},
 type={symbols}}%
 {\gls{volume}/\gls{volume}}%
@@ -233,6 +233,7 @@ type={symbols}}%
 \glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{41}}
 \glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{42}}
 \glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{46}}
+\glsxtrfieldlistadd{vpv}{loclist}{\glsnoidxdisplayloc{}{page}{glsnumberformat}{48}}
 
 
 \bibglsnewsymbol{wpw}%

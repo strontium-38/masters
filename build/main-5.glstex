@@ -137,12 +137,20 @@ type={units-pt}}%
 {fator de diluição ($X$ vezes)}
 
 
-\bibglsnewsymbol{pt.nml}%
+\bibglsnewsymbol{pt.nl}%
 {symbol={\unit{\NL}},
 sort={16|},
 type={units-pt}}%
 {\unit{\NL}}%
 {litro normalizado (em condições padrão)}
+
+
+\bibglsnewsymbol{pt.nml}%
+{symbol={\unit{\nml}},
+sort={17|},
+type={units-pt}}%
+{\unit{\nml}}%
+{mililitro normalizado (em condições padrão)}
 
 
 \bibglsnewsymbol{pt.volume}%

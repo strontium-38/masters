@@ -137,12 +137,20 @@ type={units}}%
 {dilution factor ($X$ times)}
 
 
-\bibglsnewsymbol{nml}%
+\bibglsnewsymbol{nl}%
 {symbol={\unit{\NL}},
 sort={16|},
 type={units}}%
 {\unit{\NL}}%
 {normalised litre (at standard conditions)}
+
+
+\bibglsnewsymbol{nml}%
+{symbol={\unit{\nml}},
+sort={17|},
+type={units}}%
+{\unit{\nml}}%
+{normalised millilitre (at standard conditions)}
 
 
 \bibglsnewsymbol{volume}%
