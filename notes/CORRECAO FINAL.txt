@@ -1,0 +1,7 @@
+contents -> table of contents *
+
+colocar tablea de figuras e tableas no contents *?*
+
+mover objetivo para dentro da introducao *
+
+remover header de paginacao *

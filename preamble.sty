@@ -42,6 +42,10 @@
 \babelprovide[import, main]{english}
 \babelprovide[import]{portuguese}
 
+\addto\captionsenglish{%
+  \renewcommand{\contentsname}{Table of Contents}%
+}
+
 \usepackage{datetime}
 \usepackage{csquotes}
 
@@ -67,11 +71,10 @@
 % ----- Headers & Footers -----
 \usepackage{fancyhdr}
 \pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\nouppercase{\leftmark}}
-\fancyhead[R]{\thepage}
-\renewcommand{\headrulewidth}{0.4pt}
-\fancypagestyle{plain}{
+\fancyhf{}                       % clear everything
+\fancyfoot[C]{\thepage}          % page number, centered, bottom
+\renewcommand{\headrulewidth}{0pt}   % no header rule
+\fancypagestyle{plain}{          % chapter-opening pages
   \fancyhf{}
   \fancyfoot[C]{\thepage}
   \renewcommand{\headrulewidth}{0pt}
@@ -156,7 +159,7 @@
 \usepackage{microtype}
 
 % ----- Hyperlinks (load last) -----
-\usepackage{hyperref}
+\usepackage[pdfpagelabels,plainpages=false,hypertexnames=true]{hyperref}
 \hypersetup{
     colorlinks = true,
     linkcolor  = black,

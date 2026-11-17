@@ -20,12 +20,15 @@
 
 \begin{document}
 
-% Roman page numbering for front matter
-\pagenumbering{roman}
-
 % Cover page
+\hypersetup{pageanchor=false}
 \input{cover}
 \cleardoublepage
+\hypersetup{pageanchor=true}
+
+% Roman page numbering for front matter
+\pagenumbering{roman}
+\setcounter{page}{1}
 
 \glsresetall
 
@@ -51,10 +54,15 @@
 \cleardoublepage
 
 % List of figures
-\listoffigures
 \cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{\listfigurename}
+\listoffigures
 
 % List of tables
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{\listtablename}
 \listoftables
 \cleardoublepage
 

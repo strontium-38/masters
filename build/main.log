@@ -1,5 +1,5 @@
-This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/nixos.org)  (format=lualatex 1980.1.1)  16 NOV 2026 20:47
- system commands enabled.
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/nixos.org)  (format=lualatex 1980.1.1)  17 NOV 2026 23:00
+ restricted system commands enabled.
 **main.tex
 (./main.tex
 LaTeX2e <2025-11-01>
@@ -1836,7 +1836,7 @@ mbles
 (/nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-t
 exmfdist/tex/latex/tools/shellesc.sty
 Package: shellesc 2023/07/08 v1.0d unified shell escape interface for LaTeX
-Package shellesc Info: Unrestricted shell escape enabled on input line 75.
+Package shellesc Info: Restricted shell escape enabled on input line 77.
 )
 (/nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-t
 exmfdist/tex/latex/currfile/currfile.sty
@@ -2468,6 +2468,9 @@ Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 exmfdist/tex/latex/hyperref/puenc.def
 File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
 )
+Package hyperref Info: Option `pdfpagelabels' set `true' on input line 4072.
+Package hyperref Info: Option `plainpages' set `false' on input line 4072.
+Package hyperref Info: Option `hypertexnames' set `true' on input line 4072.
 Package hyperref Info: Hyper figures OFF on input line 4201.
 Package hyperref Info: Link nesting OFF on input line 4206.
 Package hyperref Info: Hyper index ON on input line 4209.
@@ -2523,7 +2526,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip152
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 165.
+Package hyperref Info: Option `colorlinks' set `true' on input line 168.
 
 (/nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-t
 exmfdist/tex/generic/xstring/xstring.sty
@@ -2751,11 +2754,11 @@ File: glossaries-extra-abbrstyles.def 2025/11/03 v1.9 (NLCT)
 )
 
 Package glossaries-extra Warning: Glossary type `abbreviations' already exists 
-on input line 223.
+on input line 226.
 
 
 Package glossaries-extra Warning: Glossary type `symbols' already exists on inp
-ut line 224.
+ut line 227.
 
 (./build/main.glstex) (./build/main-1.glstex) (./build/main-2.glstex)
 (./build/main-3.glstex) (./build/main-4.glstex) (./build/main-5.glstex))
@@ -3238,8 +3241,10 @@ Package hyperref Info: Link coloring ON on input line 21.
 \openout7 = main.out
 
 (/nix/store/fwd4z6722k89ypl1q2av310h60xx55xp-texlive-combined-full-2025-final-t
-exmfdist/tex/latex/elements/elements_names_english.def) (./cover.tex
-<assets/logos/logo_esa.png, id=236, 619.71526pt x 153.2124pt>
+exmfdist/tex/latex/elements/elements_names_english.def)
+Package hyperref Info: Option `pageanchor' set `false' on input line 24.
+ (./cover.tex
+<assets/logos/logo_esa.png, id=244, 619.71526pt x 153.2124pt>
 File: assets/logos/logo_esa.png Graphic file (type png)
 <use assets/logos/logo_esa.png>
 Package luatex.def Info: assets/logos/logo_esa.png  used on input line 10.
@@ -3253,7 +3258,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `STIXTwoMath' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-<assets/logos/UTFPR_logo.png, id=237, 2341.74875pt x 877.2775pt>
+<assets/logos/UTFPR_logo.png, id=245, 2341.74875pt x 877.2775pt>
 File: assets/logos/UTFPR_logo.png Graphic file (type png)
 <use assets/logos/UTFPR_logo.png>
 Package luatex.def Info: assets/logos/UTFPR_logo.png  used on input line 15.
@@ -3264,17 +3269,18 @@ Non-PDF special ignored!
 {/nix/store/n5ldls7l2i9akfi2cxdh5ylf6hmvz15k-texlive-combined-full-2025-final/sh
 are/texmf-var/fonts/map/pdftex/updmap/pdftex.map}<./assets/logos/logo_esa.png><.
 /assets/logos/UTFPR_logo.png>])
+Package hyperref Info: Option `pageanchor' set `true' on input line 27.
+
 \openout2 = sections/frontmatter/acknowledgements.aux
 
-(./sections/frontmatter/acknowledgements.tex)
-warning  (pdf backend): ignoring duplicate destination with the name 'page.i'
-[1
+(./sections/frontmatter/acknowledgements.tex) [1
 
 
 
 ]
 \openout2 = sections/frontmatter/abstract.aux
- (./sections/frontmatter/abstract.tex [2
+
+(./sections/frontmatter/abstract.tex [2
 
 
 
@@ -3296,12 +3302,13 @@ warning  (pdf backend): ignoring duplicate destination with the name 'page.i'
 \openout8 = main.toc
  [8]
 (./build/main.lof
-Overfull \hbox (6.70424pt too wide) in paragraph at lines 7--7
+Overfull \hbox (6.70424pt too wide) in paragraph at lines 6--6
  [][] [][][]\TU/LiberationSerif(0)/m/n/12 Crude glyc-erol from biodiesel pro-duc
 -tion (Adapted from: [][]Gar-la-p-ati, Shankar, 
  []
 
 [9
+
 
 ])
 \tf@lof=\write9
@@ -3398,14 +3405,10 @@ and I'll forget about whatever was undefined.
 
 
 
-] [2] [3]
-\bbl@ensure@english {Chapter} 2.
-) [4
-
-]
+] [2] [3]) [4]
 \openout2 = sections/chapters/02_literature_review.aux
  (./sections/chapters/02_literature_review.tex
-\bbl@ensure@english {Chapter} 3.
+\bbl@ensure@english {Chapter} 2.
 
 Overfull \hbox (16.00272pt too wide) in paragraph at lines 4--4
 []\TU/LiberationSerif(0)/b/n/17.28 Biodiesel Pro-duc-tion and the Crude Glyc-ero
@@ -3432,7 +3435,7 @@ File: assets/graphs/gebreegziabher2025-flow-ferm.tex Graphic file (type tex)
 [14] [15]
 \openout2 = sections/chapters/03_materials_methods.aux
  (./sections/chapters/03_materials_methods.tex
-\bbl@ensure@english {Chapter} 4.
+\bbl@ensure@english {Chapter} 3.
 [16
 
 
@@ -3458,20 +3461,20 @@ Missing character: There is no ; (U+003B) in font nullfont!
 ]
 warning  (file assets/photos/ampts/ampts.jpg) (readjpg): Exif resolution 72dpi x
  72dpi differs from the input resolution 96dpi x 96dpi
-<assets/photos/ampts/ampts.jpg, id=1260, 2312.64pt x 2500.34125pt>
+<assets/photos/ampts/ampts.jpg, id=1270, 2312.64pt x 2500.34125pt>
 File: assets/photos/ampts/ampts.jpg Graphic file (type jpg)
 <use assets/photos/ampts/ampts.jpg>
 Package luatex.def Info: assets/photos/ampts/ampts.jpg  used on input line 117.
 
 (luatex.def)             Requested size: 192.0548pt x 207.62366pt.
-<assets/photos/ampts/ampts_co2.jpg, id=1261, 2312.64pt x 4111.36pt>
+<assets/photos/ampts/ampts_co2.jpg, id=1271, 2312.64pt x 4111.36pt>
 File: assets/photos/ampts/ampts_co2.jpg Graphic file (type jpg)
 <use assets/photos/ampts/ampts_co2.jpg>
 Package luatex.def Info: assets/photos/ampts/ampts_co2.jpg  used on input line 
 124.
 (luatex.def)             Requested size: 123.71973pt x 219.94618pt.
 [19]
-<assets/photos/ampts/ampts_sys-print.png, id=1268, 651.18282pt x 627.09282pt>
+<assets/photos/ampts/ampts_sys-print.png, id=1279, 651.18282pt x 627.09282pt>
 File: assets/photos/ampts/ampts_sys-print.png Graphic file (type png)
 <use assets/photos/ampts/ampts_sys-print.png>
 Package luatex.def Info: assets/photos/ampts/ampts_sys-print.png  used on input
@@ -3489,7 +3492,7 @@ Overfull \hbox (5.79388pt too wide) in paragraph at lines 199--199
 \openout2 = sections/chapters/04_results.aux
 
 (./sections/chapters/04_results.tex
-\bbl@ensure@english {Chapter} 5.
+\bbl@ensure@english {Chapter} 4.
 [27
 
 
@@ -3500,7 +3503,7 @@ Overfull \hbox (5.79388pt too wide) in paragraph at lines 199--199
 ]
 warning  (file assets/photos/reactor/reator-19-5.jpg) (readjpg): Exif resolution
  72dpi x 72dpi differs from the input resolution 96dpi x 96dpi
-<assets/photos/reactor/reator-19-5.jpg, id=1582, 1689.31125pt x 2664.95625pt>
+<assets/photos/reactor/reator-19-5.jpg, id=1592, 1689.31125pt x 2664.95625pt>
 File: assets/photos/reactor/reator-19-5.jpg Graphic file (type jpg)
 <use assets/photos/reactor/reator-19-5.jpg>
 Package luatex.def Info: assets/photos/reactor/reator-19-5.jpg  used on input l
@@ -3509,7 +3512,7 @@ ine 165.
 
 warning  (file assets/photos/reactor/reator-22-5.jpg) (readjpg): Exif resolution
  72dpi x 72dpi differs from the input resolution 96dpi x 96dpi
-<assets/photos/reactor/reator-22-5.jpg, id=1583, 1870.99pt x 3112.62875pt>
+<assets/photos/reactor/reator-22-5.jpg, id=1593, 1870.99pt x 3112.62875pt>
 File: assets/photos/reactor/reator-22-5.jpg Graphic file (type jpg)
 <use assets/photos/reactor/reator-22-5.jpg>
 Package luatex.def Info: assets/photos/reactor/reator-22-5.jpg  used on input l
@@ -3520,14 +3523,14 @@ ine 172.
 ]
 warning  (file assets/photos/reactor/reator-limp-seco-24-8.jpg) (readjpg): Exif 
 resolution 72dpi x 72dpi differs from the input resolution 96dpi x 96dpi
-<assets/photos/reactor/reator-limp-seco-24-8.jpg, id=1592, 2312.64pt x 3490.038
+<assets/photos/reactor/reator-limp-seco-24-8.jpg, id=1602, 2312.64pt x 3490.038
 76pt>
 File: assets/photos/reactor/reator-limp-seco-24-8.jpg Graphic file (type jpg)
 <use assets/photos/reactor/reator-limp-seco-24-8.jpg>
 Package luatex.def Info: assets/photos/reactor/reator-limp-seco-24-8.jpg  used 
 on input line 186.
 (luatex.def)             Requested size: 106.69783pt x 160.98573pt.
-<assets/photos/reactor/reator-limp-agua-24-8.jpg, id=1593, 2312.64pt x 4111.36p
+<assets/photos/reactor/reator-limp-agua-24-8.jpg, id=1603, 2312.64pt x 4111.36p
 t>
 File: assets/photos/reactor/reator-limp-agua-24-8.jpg Graphic file (type jpg)
 <use assets/photos/reactor/reator-limp-agua-24-8.jpg>
@@ -3614,7 +3617,7 @@ PGFPlots: reading {data/processed/analysis.csv}
  [40]) [41]
 \openout2 = sections/chapters/05_discussion.aux
  (./sections/chapters/05_discussion.tex
-\bbl@ensure@english {Chapter} 6.
+\bbl@ensure@english {Chapter} 5.
 [42
 
 
@@ -3701,7 +3704,7 @@ Overfull \hbox (66.40497pt too wide) in paragraph at lines 299--300
 [45]) [46] [47]
 \openout2 = sections/chapters/06_conclusion.aux
  (./sections/chapters/06_conclusion.tex
-\bbl@ensure@english {Chapter} 7.
+\bbl@ensure@english {Chapter} 6.
 ! Extra }, or forgotten \endgroup.
 \l__siunitx_print_tmp_tl ...a_font_inner: \egroup 
                                                   
@@ -3836,22 +3839,22 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: BD934A94B75E32CCD65112F431BFA2EF;10324.
+(rerunfilecheck)             Checksum: F267A09F1A9567A3DDAE38DD6ED3EB00;10597.
 Package logreq Info: Writing requests to 'main.run.xml'.
 
 \openout1 = main.run.xml
 )
 
 Here is how much of LuaTeX's memory you used:
- 84665 strings out of 476076
- 477083,8504848 words of node,token memory allocated
+ 84668 strings out of 476076
+ 477084,8504848 words of node,token memory allocated
  1682 words of node memory still in use:
    7 hlist, 2 vlist, 2 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 3 glyph, 18
 6 attribute, 123 glue_spec, 94 attribute_list, 2 write, 43 pdf_action nodes
-   avail lists: 1:14,2:78635,3:49198,4:508,5:310,6:499,7:8017,8:86,9:3681,10:217
+   avail lists: 1:19,2:78629,3:49198,4:506,5:317,6:499,7:7985,8:86,9:3681,10:217
 ,11:770,12:2
- 104754 multiletter control sequences out of 65536+600000
- 141 fonts using 80288351 bytes
+ 104755 multiletter control sequences out of 65536+600000
+ 141 fonts using 80289135 bytes
  110i,25n,152p,5815b,6201s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 warning  (pdf backend): unreferenced destination with name 'glo:pt.tn'
@@ -3893,10 +3896,10 @@ erationSerif-Regular.ttf></nix/store/6wkcdiynh2rgqwlljcg4h9iljf5q9zi1-liberation
 -fonts-2.1.5/share/fonts/truetype/LiberationSerif-Italic.ttf></nix/store/6wkcdiy
 nh2rgqwlljcg4h9iljf5q9zi1-liberation-fonts-2.1.5/share/fonts/truetype/Liberation
 Serif-Bold.ttf>
-Output written on main.pdf (69 pages, 11440889 bytes).
+Output written on main.pdf (69 pages, 11436982 bytes).
 
-PDF statistics: 2092 PDF objects out of 2487 (max. 8388607)
- 1735 compressed objects within 18 object streams
- 296 named destinations out of 1000 (max. 131072)
- 472 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 2102 PDF objects out of 2487 (max. 8388607)
+ 1745 compressed objects within 18 object streams
+ 298 named destinations out of 1000 (max. 131072)
+ 488 words of extra memory for PDF output out of 10000 (max. 100000000)
 

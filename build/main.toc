@@ -4,60 +4,62 @@
 \contentsline {chapter}{\numberline {III}Resumo}{iv}{section*.6}%
 \babel@toc {portuguese}{}\relax 
 \babel@toc {english}{}\relax 
-\contentsline {chapter}{List of Abbreviations}{xii}{section*.7}%
-\contentsline {chapter}{List of Symbols}{xiv}{section*.9}%
-\contentsline {chapter}{List of Units}{xv}{section*.11}%
+\contentsline {chapter}{\bbl@ensure@english {List of Figures}}{ix}{section*.7}%
+\contentsline {chapter}{\bbl@ensure@english {List of Tables}}{xi}{section*.8}%
+\contentsline {chapter}{List of Abbreviations}{xii}{section*.9}%
+\contentsline {chapter}{List of Symbols}{xiv}{section*.11}%
+\contentsline {chapter}{List of Units}{xv}{section*.13}%
 \contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
-\contentsline {chapter}{\numberline {2}Objectives}{4}{chapter.2}%
-\contentsline {section}{\numberline {2.1}General Objectives}{4}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Specific Objectives}{4}{section.2.2}%
-\contentsline {chapter}{\numberline {3}Literature Review}{5}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Biodiesel Production and the Crude Glycerol By-Product}{5}{section.3.1}%
-\contentsline {subsection}{\numberline {3.1.1}Transesterification Chemistry and Glycerol Stoichiometry}{5}{subsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.1.2}Feedstock and Process Variability}{6}{subsection.3.1.2}%
-\contentsline {subsection}{\numberline {3.1.3}Global Generation Volumes}{6}{subsection.3.1.3}%
-\contentsline {section}{\numberline {3.2}Composition and Contamination of Crude Glycerol}{7}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Impurity Profile}{7}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {3.2.2}Sources of Variability}{8}{subsection.3.2.2}%
-\contentsline {subsection}{\numberline {3.2.3}Impact of Impurities on Biological Conversion}{8}{subsection.3.2.3}%
-\contentsline {section}{\numberline {3.3}Fundamentals of Anaerobic Digestion}{9}{section.3.3}%
-\contentsline {subsection}{\numberline {3.3.1}Metabolic Stages}{9}{subsection.3.3.1}%
-\contentsline {subsection}{\numberline {3.3.2}Key Operational Parameters}{11}{subsection.3.3.2}%
-\contentsline {section}{\numberline {3.4}Methane Production}{12}{section.3.4}%
-\contentsline {subsection}{\numberline {3.4.1}Typical Yields from Organic Substrates}{12}{subsection.3.4.1}%
-\contentsline {subsection}{\numberline {3.4.2}Enhancement Through Co-Digestion}{13}{subsection.3.4.2}%
-\contentsline {section}{\numberline {3.5}Process Monitoring and Stability Indicators}{14}{section.3.5}%
-\contentsline {chapter}{\numberline {4}Materials and Methods}{16}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Collection and Preparation of the Food Waste}{16}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Crude Glycerol Collection}{16}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Inoculum Collection}{16}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Physical and Chemical Characterisation}{17}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}TS and VS Determination}{17}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Density Determination}{17}{subsection.4.4.2}%
-\contentsline {subsection}{\numberline {4.4.3}Determination of TOC and TN}{18}{subsection.4.4.3}%
-\contentsline {section}{\numberline {4.5}Experimental Setup}{18}{section.4.5}%
-\contentsline {subsection}{\numberline {4.5.1}Feeding Solution}{19}{subsection.4.5.1}%
-\contentsline {subsection}{\numberline {4.5.2}Biogas Production}{19}{subsection.4.5.2}%
-\contentsline {subsection}{\numberline {4.5.3}Analysis Methods}{21}{subsection.4.5.3}%
-\contentsline {subsection}{\numberline {4.5.4}Feeding of the reactor}{21}{subsection.4.5.4}%
-\contentsline {section}{\numberline {4.6}Equations Used}{23}{section.4.6}%
-\contentsline {chapter}{\numberline {5}Results}{27}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Physical and Chemical Characterisation Results}{27}{section.5.1}%
-\contentsline {subsection}{\numberline {5.1.1}Solids Content}{28}{subsection.5.1.1}%
-\contentsline {subsection}{\numberline {5.1.2}Density}{29}{subsection.5.1.2}%
-\contentsline {subsection}{\numberline {5.1.3}Total Carbon and Total Nitrogen}{29}{subsection.5.1.3}%
-\contentsline {section}{\numberline {5.2}Reactor Condition and Visual Observations}{29}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Biogas Production}{31}{section.5.3}%
-\contentsline {subsection}{\numberline {5.3.1}Overall Production}{31}{subsection.5.3.1}%
-\contentsline {subsection}{\numberline {5.3.2}Adaptation Phase}{32}{subsection.5.3.2}%
-\contentsline {subsection}{\numberline {5.3.3}Co-digestion of Food Waste and Crude Glycerol}{34}{subsection.5.3.3}%
-\contentsline {subsection}{\numberline {5.3.4}Digestion of Crude Glycerol}{36}{subsection.5.3.4}%
-\contentsline {subsection}{\numberline {5.3.5}Post-feeding Period}{38}{subsection.5.3.5}%
-\contentsline {subsection}{\numberline {5.3.6}Alkalinity and Volatile Fatty Acids}{40}{subsection.5.3.6}%
-\contentsline {chapter}{\numberline {6}Discussion}{42}{chapter.6}%
-\contentsline {chapter}{\numberline {7}Conclusion}{48}{chapter.7}%
-\contentsline {section}{\numberline {7.1}Limitations and Future Work}{49}{section.7.1}%
-\contentsline {chapter}{References}{51}{chapter*.44}%
+\contentsline {section}{\numberline {1.1}Objectives}{3}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}General Objectives}{3}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Specific Objectives}{3}{subsection.1.1.2}%
+\contentsline {chapter}{\numberline {2}Literature Review}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Biodiesel Production and the Crude Glycerol By-Product}{5}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Transesterification Chemistry and Glycerol Stoichiometry}{5}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Feedstock and Process Variability}{6}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Global Generation Volumes}{6}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Composition and Contamination of Crude Glycerol}{7}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Impurity Profile}{7}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Sources of Variability}{8}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Impact of Impurities on Biological Conversion}{8}{subsection.2.2.3}%
+\contentsline {section}{\numberline {2.3}Fundamentals of Anaerobic Digestion}{9}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Metabolic Stages}{9}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Key Operational Parameters}{11}{subsection.2.3.2}%
+\contentsline {section}{\numberline {2.4}Methane Production}{12}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Typical Yields from Organic Substrates}{12}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Enhancement Through Co-Digestion}{13}{subsection.2.4.2}%
+\contentsline {section}{\numberline {2.5}Process Monitoring and Stability Indicators}{14}{section.2.5}%
+\contentsline {chapter}{\numberline {3}Materials and Methods}{16}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Collection and Preparation of the Food Waste}{16}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Crude Glycerol Collection}{16}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Inoculum Collection}{16}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Physical and Chemical Characterisation}{17}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}TS and VS Determination}{17}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Density Determination}{17}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Determination of TOC and TN}{18}{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}Experimental Setup}{18}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Feeding Solution}{19}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Biogas Production}{19}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}Analysis Methods}{21}{subsection.3.5.3}%
+\contentsline {subsection}{\numberline {3.5.4}Feeding of the reactor}{21}{subsection.3.5.4}%
+\contentsline {section}{\numberline {3.6}Equations Used}{23}{section.3.6}%
+\contentsline {chapter}{\numberline {4}Results}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Physical and Chemical Characterisation Results}{27}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Solids Content}{28}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Density}{29}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Total Carbon and Total Nitrogen}{29}{subsection.4.1.3}%
+\contentsline {section}{\numberline {4.2}Reactor Condition and Visual Observations}{29}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Biogas Production}{31}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Overall Production}{31}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Adaptation Phase}{32}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Co-digestion of Food Waste and Crude Glycerol}{34}{subsection.4.3.3}%
+\contentsline {subsection}{\numberline {4.3.4}Digestion of Crude Glycerol}{36}{subsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.3.5}Post-feeding Period}{38}{subsection.4.3.5}%
+\contentsline {subsection}{\numberline {4.3.6}Alkalinity and Volatile Fatty Acids}{40}{subsection.4.3.6}%
+\contentsline {chapter}{\numberline {5}Discussion}{42}{chapter.5}%
+\contentsline {chapter}{\numberline {6}Conclusion}{48}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Limitations and Future Work}{49}{section.6.1}%
+\contentsline {chapter}{References}{51}{chapter*.46}%
 \babel@toc {english}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {english}{}\relax 
